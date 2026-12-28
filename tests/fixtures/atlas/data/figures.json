@@ -1,0 +1,59 @@
+[
+  {
+    "id": "al-mansur",
+    "name": {
+      "en": "al-Mansur",
+      "ar": "المنصور",
+      "ar_reviewed": false
+    },
+    "kind": "ruler",
+    "is_companion": false,
+    "roles": [
+      "caliph"
+    ],
+    "gender": "male",
+    "born": {
+      "year": 714
+    },
+    "died": {
+      "year": 775
+    },
+    "dating": "historical",
+    "polity_ids": [
+      "abbasid-caliphate"
+    ],
+    "reigns": [
+      {
+        "polity_id": "abbasid-caliphate",
+        "valid": {
+          "start": 754,
+          "end": 775
+        },
+        "title_qid": "Q131755"
+      }
+    ],
+    "tags": [
+      "islam"
+    ],
+    "image_id": null,
+    "religious": false,
+    "wikidata_qid": "Q31066",
+    "openiti_id": null,
+    "sitelinks": null,
+    "summary": {
+      "en": "Second Abbasid caliph.",
+      "ar": "الخليفة العباسي الثاني.",
+      "ar_reviewed": false
+    },
+    "body": null,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-18",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  }
+]

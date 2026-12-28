@@ -1,0 +1,23 @@
+# Source tiers (owner-editable). Kept in step with Chronos Atlas's agents/config/source-tiers.json,
+# which its CI uses: a fact needs one tier-1 source, or two tier-1/2 sources from independent
+# sites (different registrable domains). Tier 3 (everything else, Wikipedia included) helps find
+# sources but never counts. Wikidata counts as tier 1 only for a statement whose rendered line
+# carries a real reference ("| refs: ..." and not "| refs: none").
+#
+# demoted: domains moved down one tier after you confirmed a suggestion on the Settings tab
+# (low approval rate). Never changed without your confirmation.
+tier1:
+  domains: [iranicaonline.org, pleiades.stoa.org, wikidata.org, kitab-project.org, openiti.org,
+            referenceworks.brill.com, brill.com, cambridge.org, academic.oup.com, jstor.org, persee.fr,
+            cairn.info, journals.openedition.org, doi.org]
+  url_prefixes: ["https://github.com/OpenITI/", "https://raw.githubusercontent.com/OpenITI/"]
+  host_suffixes: [.edu, .ac.uk, .ac.il, .ac.ir, .ac.jp, .edu.au, .edu.tr, .ac.at, .uni-heidelberg.de,
+                  .uni-muenchen.de, .uu.nl, .leidenuniv.nl, .unibo.it, .sorbonne-universite.fr]
+tier2:
+  domains: [britannica.com, metmuseum.org, britishmuseum.org, loc.gov, bnf.fr, data.bnf.fr, vam.ac.uk,
+            worldcat.org]
+  url_prefixes: []
+  host_suffixes: [.gov]
+public_suffixes_2: [ac.uk, co.uk, org.uk, gov.uk, ac.il, ac.ir, ac.jp, edu.au, edu.tr, ac.at, com.au, co.jp,
+                    edu.eg, edu.sa, gov.sa, com.tr]
+demoted: []

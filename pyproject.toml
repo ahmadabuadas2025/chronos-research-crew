@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chronos-research-crew"
+version = "0.1.0"
+description = "CrewAI system that researches world history by region and period for Chronos Atlas, verifies every fact against quoted sources, and stops at a pending change set. A person approves; only then is a pull request opened. Never merges, never pushes to main."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "crewai[anthropic]>=1.15",
+  "pydantic>=2",
+  "pyyaml",
+  "python-dotenv",
+  "rich",
+  "typer",
+  "fastapi",
+  "uvicorn[standard]",
+  "jsonschema",
+  "httpx",
+  "pyjwt[crypto]",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+chronos-research = "chronos_research.__main__:app"
+
+[tool.setuptools.packages.find]
+include = ["chronos_research*"]
+
+[tool.setuptools.package-data]
+chronos_research = ["config/*.yaml", "web/static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]

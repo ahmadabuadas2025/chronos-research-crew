@@ -1,0 +1,653 @@
+{
+ "manzikert": {
+  "id": "manzikert",
+  "dropped": null,
+  "qid": "Q200032",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q200032.json",
+  "label": "Battle of Manzikert",
+  "text": "Q200032 | label en = Battle of Manzikert | label ar = معركة ملاذكرد\nQ200032 | P625 coordinate location = 39.1000, 42.5900 | refs: none\nQ200032 | P31 instance of = Q178561 (battle) | refs: none\nQ200032 | P18 image = 131 Bataille de Malazgirt.jpg | refs: none\nQ200032 | P276 location = Q746811 (ملاذكرد) | sourcing circumstances = Q21818619 (near) | refs: none\nQ200032 | P585 point in time = 1071 | refs: none\nQ200032 | P17 country = Q43 (Turkey) | refs: none\nQ200032 | P361 part of = Q1827267 (Byzantine–Seljuq Wars) | refs: none\nQ200032 | P710 participant = Q12544 (Byzantine Empire) | refs: none\nQ200032 | P710 participant = Q3708094 (Seljuk Empire) | refs: none",
+  "lines": [
+   "Q200032 | label en = Battle of Manzikert | label ar = معركة ملاذكرد",
+   "Q200032 | P585 point in time = 1071 | refs: none"
+  ],
+  "referenced": false
+ },
+ "ain-jalut": {
+  "id": "ain-jalut",
+  "dropped": null,
+  "qid": "Q244356",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q244356.json",
+  "label": "Battle of Ain Jalut",
+  "text": "Q244356 | label en = Battle of Ain Jalut | label ar = معركة عين جالوت\nQ244356 | P31 instance of = Q178561 (battle) | refs: none\nQ244356 | P361 part of = Q2397066 (Mongol invasions of the Levant) | refs: none\nQ244356 | P625 coordinate location = 32.5500, 35.3570 | refs: none\nQ244356 | P585 point in time = 1260 | refs: none\nQ244356 | P276 location = Q603425 (Well of Harod) | sourcing circumstances = Q21818619 (near) | refs: none\nQ244356 | P276 location = Q83241 (Galilee) | refs: none\nQ244356 | P710 participant = Q282428 (Mamluk Sultanate of Egypt) | refs: none\nQ244356 | P710 participant = Q178084 (Ilkhanate) | refs: none\nQ244356 | P710 participant = Q154667 (Kingdom of Georgia) | refs: none\nQ244356 | P710 participant = Q335088 (Armenian Kingdom of Cilicia) | refs: none\nQ244356 | P710 participant = Q180114 (Ayyubid dynasty) | refs: none\nQ244356 | P18 image = Campaign of the Battle of Ain Jalut 1260.svg | refs: none",
+  "lines": [
+   "Q244356 | label en = Battle of Ain Jalut | label ar = معركة عين جالوت",
+   "Q244356 | P585 point in time = 1260 | refs: none"
+  ],
+  "referenced": false
+ },
+ "tours": {
+  "id": "tours",
+  "dropped": null,
+  "qid": "Q173077",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q173077.json",
+  "label": "Battle of Tours",
+  "text": "Q173077 | label en = Battle of Tours | label ar = معركة بلاط الشهداء\nQ173077 | P31 instance of = Q178561 (battle) | refs: none\nQ173077 | P18 image = Steuben - Bataille de Poitiers.png | refs: none\nQ173077 | P625 coordinate location = 46.9876, 0.5344 | refs: none\nQ173077 | P276 location = Q6616 (Poitiers) | refs: none\nQ173077 | P585 point in time = 732 | refs: none\nQ173077 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ173077 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ173077 | P361 part of = Q275918 (Muslim conquests) | refs: none\nQ173077 | P361 part of = Q129124 (Umayyad invasion of Gaul) | refs: none\nQ173077 | P710 participant = Q146246 (Francia) | refs: none\nQ173077 | P710 participant = Q8575586 (Umayyad Caliphate) | refs: none\nQ173077 | P17 country = Q142 (France) | refs: none",
+  "lines": [
+   "Q173077 | label en = Battle of Tours | label ar = معركة بلاط الشهداء",
+   "Q173077 | P585 point in time = 732 | refs: none"
+  ],
+  "referenced": false
+ },
+ "nahavand": {
+  "id": "nahavand",
+  "dropped": null,
+  "qid": "Q603549",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q603549.json",
+  "label": "Battle of Nahāvand",
+  "text": "Q603549 | label en = Battle of Nahāvand | label ar = معركة نهاوند\nQ603549 | P31 instance of = Q178561 (battle) | refs: none\nQ603549 | P361 part of = Q887684 (Muslim conquest of Persia) | refs: none\nQ603549 | P585 point in time = 642 | refs: none\nQ603549 | P276 location = Q720045 (Nahavand) | refs: none\nQ603549 | P18 image = Castle Nahavend by Eugène Flandin.jpg | refs: none\nQ603549 | P625 coordinate location = 31.5830, 44.5000 | refs: none\nQ603549 | P17 country = Q83891 (Sasanian Empire) | refs: none\nQ603549 | P17 country = Q794 (Iran) | refs: none\nQ603549 | P710 participant = Q83891 (Sasanian Empire) | refs: none\nQ603549 | P710 participant = Q12490507 (Rashidun Caliphate) | refs: none",
+  "lines": [
+   "Q603549 | label en = Battle of Nahāvand | label ar = معركة نهاوند",
+   "Q603549 | P585 point in time = 642 | refs: none"
+  ],
+  "referenced": false
+ },
+ "guadalete": {
+  "id": "guadalete",
+  "dropped": null,
+  "qid": "Q504172",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q504172.json",
+  "label": "Battle of Guadalete",
+  "text": "Q504172 | label en = Battle of Guadalete | label ar = معركة وادي لكة\nQ504172 | P31 instance of = Q178561 (battle) | refs: none\nQ504172 | P18 image = The battle of Guadelete.jpg | refs: none\nQ504172 | P18 image = Mariano Barbasán - Batalla de Guadalete.jpg | refs: none\nQ504172 | P625 coordinate location = 36.6000, -6.2167 | refs: none\nQ504172 | P361 part of = Q1455917 (Umayyad conquest of Hispania) | refs: none\nQ504172 | P585 point in time = 711 | refs: none\nQ504172 | P276 location = Q12837 (Iberian Peninsula) | refs: none\nQ504172 | P710 participant = Q126936 (Visigothic Kingdom) | refs: none\nQ504172 | P710 participant = Q8575586 (Umayyad Caliphate) | refs: none\nQ504172 | P710 participant = Q59551740 (Umayyad Army) | refs: none\nQ504172 | P17 country = Q126936 (Visigothic Kingdom) | refs: none\nQ504172 | P17 country = Q29 (Spain) | refs: none\nQ504172 | P131 located in the administrative territorial entity = Q222702 (Tarifa) | refs: reference URL = https://www.lavozdigital.es/provincia/investigacion-cambia-historia-batalla-guadalete-tarifa-20230625231209-ntv.html",
+  "lines": [
+   "Q504172 | label en = Battle of Guadalete | label ar = معركة وادي لكة",
+   "Q504172 | P585 point in time = 711 | refs: none"
+  ],
+  "referenced": false
+ },
+ "navas-de-tolosa": {
+  "id": "navas-de-tolosa",
+  "dropped": null,
+  "qid": "Q219697",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q219697.json",
+  "label": "Battle of Las Navas de Tolosa",
+  "text": "Q219697 | label en = Battle of Las Navas de Tolosa | label ar = معركة العقاب\nQ219697 | P18 image = Batalla de las Navas de Tolosa, por Francisco van Halen.jpg | refs: none\nQ219697 | P17 country = Q199688 (Almohad Caliphate) | refs: none\nQ219697 | P17 country = Q29 (Spain) | refs: none\nQ219697 | P625 coordinate location = 38.3430, -3.5490 | refs: P195 = Q6034323 (Museo de la batalla de las Navas de Tolosa)\nQ219697 | P31 instance of = Q178561 (battle) | refs: none\nQ219697 | P276 location = Q1774857 (Santa Elena) | sourcing circumstances = Q21818619 (near) | refs: none\nQ219697 | P585 point in time = 1212 | refs: none\nQ219697 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ219697 | P1343 described by source = Q19190511 (New Encyclopedic Dictionary) | refs: none\nQ219697 | P710 participant = Q199688 (Almohad Caliphate) | refs: none\nQ219697 | P710 participant = Q179293 (Kingdom of Castile) | refs: none\nQ219697 | P710 participant = Q204920 (Crown of Aragon) | refs: none\nQ219697 | P710 participant = Q200262 (Kingdom of Navarre) | refs: none\nQ219697 | P361 part of = Q2993572 (Almohad wars in the Iberian Peninsula) | refs: none",
+  "lines": [
+   "Q219697 | label en = Battle of Las Navas de Tolosa | label ar = معركة العقاب",
+   "Q219697 | P585 point in time = 1212 | refs: none"
+  ],
+  "referenced": false
+ },
+ "chaldiran": {
+  "id": "chaldiran",
+  "dropped": null,
+  "qid": "Q745110",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q745110.json",
+  "label": "Battle of Chaldiran",
+  "text": "Q745110 | label en = Battle of Chaldiran | label ar = معركة جالديران\nQ745110 | P625 coordinate location = 39.0889, 44.3270 | refs: none\nQ745110 | P31 instance of = Q178561 (battle) | refs: none\nQ745110 | P276 location = Q5068668 (Chaldoran) | refs: none\nQ745110 | P585 point in time = 1514 | refs: none\nQ745110 | P18 image = A painting in Chehel Sotoun1.jpg | refs: none\nQ745110 | P710 participant = Q12560 (Ottoman Empire) | refs: none\nQ745110 | P710 participant = Q18234383 (Safavid Iran) | refs: none\nQ745110 | P361 part of = Q134937344 (Ottoman–Persian wars) | refs: none\nQ745110 | P17 country = Q18234383 (Safavid Iran) | refs: none\nQ745110 | P17 country = Q794 (Iran) | refs: none",
+  "lines": [
+   "Q745110 | label en = Battle of Chaldiran | label ar = معركة جالديران",
+   "Q745110 | P585 point in time = 1514 | refs: none"
+  ],
+  "referenced": false
+ },
+ "mohacs": {
+  "id": "mohacs",
+  "dropped": null,
+  "qid": "Q178510",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q178510.json",
+  "label": "Battle of Mohács",
+  "text": "Q178510 | label en = Battle of Mohács | label ar = معركة موهاج\nQ178510 | P625 coordinate location = 45.9414, 18.6472 | refs: none\nQ178510 | P31 instance of = Q178561 (battle) | refs: none\nQ178510 | P361 part of = Q124785345 (Hungarian–Ottoman War) | refs: none\nQ178510 | P18 image = Than Mór Mohácsi csata.jpg | refs: none\nQ178510 | P276 location = Q385260 (Sátorhely) | refs: none\nQ178510 | P585 point in time = 1526 | refs: reference URL = http://www.rubicon.hu/magyar/oldalak/1526_augusztus_29_a_mohacsi_csata/\nQ178510 | P710 participant = Q12560 (Ottoman Empire) | refs: none\nQ178510 | P710 participant = Q16056854 (Kingdom of Hungary) | refs: none\nQ178510 | P17 country = Q16056854 (Kingdom of Hungary) | refs: P2924 = Var olduğu tabir edilmektedir\nQ178510 | P17 country = Q28 (Hungary) | refs: none\nQ178510 | P1343 described by source = Q135913667 (Meyer’s Universum, Vierzehnter Band) | publication date = 1850 | refs: none",
+  "lines": [
+   "Q178510 | label en = Battle of Mohács | label ar = معركة موهاج",
+   "Q178510 | P585 point in time = 1526 | refs: reference URL = http://www.rubicon.hu/magyar/oldalak/1526_augusztus_29_a_mohacsi_csata/"
+  ],
+  "referenced": true
+ },
+ "panipat-1": {
+  "id": "panipat-1",
+  "dropped": null,
+  "qid": "Q605321",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q605321.json",
+  "label": "Battle of Panipat",
+  "text": "Q605321 | label en = Battle of Panipat | label ar = معركة باني بت\nQ605321 | P31 instance of = Q178561 (battle) | refs: none\nQ605321 | P585 point in time = 1526 | refs: none\nQ605321 | P18 image = Battle of Panipat (20 April 1526). Baburnama of 1598.jpg | refs: none\nQ605321 | P18 image = Vaki'at-i Baburi - The Battle of Panipat (1526) by Deo Gujarati.jpg | refs: none\nQ605321 | P276 location = Q139706 (Panipat) | refs: none\nQ605321 | P361 part of = Q33296 (Mughal Empire) | refs: none\nQ605321 | P625 coordinate location = 29.4017, 76.9728 | refs: none\nQ605321 | P710 participant = Q33296 (Mughal Empire) | refs: none\nQ605321 | P710 participant = Q229411 (Delhi Sultanate) | refs: none\nQ605321 | P17 country = Q668 (India) | refs: none",
+  "lines": [
+   "Q605321 | label en = Battle of Panipat | label ar = معركة باني بت",
+   "Q605321 | P585 point in time = 1526 | refs: none"
+  ],
+  "referenced": false
+ },
+ "marj-dabiq": {
+  "id": "marj-dabiq",
+  "dropped": null,
+  "qid": "Q971248",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q971248.json",
+  "label": "Battle of Marj Dabiq",
+  "text": "Q971248 | label en = Battle of Marj Dabiq | label ar = معركة مرج دابق\nQ971248 | P625 coordinate location = 36.5450, 37.2750 | refs: none\nQ971248 | P31 instance of = Q178561 (battle) | refs: none\nQ971248 | P276 location = Q128731 (Dabiq) | refs: none\nQ971248 | P585 point in time = 1516 | refs: none\nQ971248 | P18 image = Battle of Marj Dabiq (1516) (miniature). Selīm-nāma, by Şūkrī-i Bitlisī, 1524 (National Library of Israel, Ms. Yah. Ar. 1116) Folio 209.jpg | refs: none\nQ971248 | P361 part of = Q4338038 (Ottoman–Mamluk War of 1516–17) | refs: none\nQ971248 | P710 participant = Q12560 (Ottoman Empire) | refs: none\nQ971248 | P710 participant = Q282428 (Mamluk Sultanate of Egypt) | refs: none\nQ971248 | P710 participant = Q160440 (Crimean Khanate) | refs: none\nQ971248 | P710 participant = Q1264808 (Beylik of Dulkadir) | refs: none\nQ971248 | P710 participant = Q2261321 (Beylik of Adana) | refs: none\nQ971248 | P17 country = Q858 (Syria) | refs: none",
+  "lines": [
+   "Q971248 | label en = Battle of Marj Dabiq | label ar = معركة مرج دابق",
+   "Q971248 | P585 point in time = 1516 | refs: none"
+  ],
+  "referenced": false
+ },
+ "ridaniya": {
+  "id": "ridaniya",
+  "dropped": null,
+  "qid": "Q537923",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q537923.json",
+  "label": "Battle of Ridaniya",
+  "text": "Q537923 | label en = Battle of Ridaniya | label ar = معركة الريدانية\nQ537923 | P31 instance of = Q178561 (battle) | refs: none\nQ537923 | P361 part of = Q4338038 (Ottoman–Mamluk War of 1516–17) | refs: none\nQ537923 | P585 point in time = 1517 | refs: none\nQ537923 | P276 location = Q79 (Egypt) | refs: none\nQ537923 | P710 participant = Q12560 (Ottoman Empire) | refs: none\nQ537923 | P710 participant = Q282428 (Mamluk Sultanate of Egypt) | refs: none\nQ537923 | P18 image = Battle of Ridaniya (1517) between Mamluks (left) and Ottomans (miniature). Selīm-nāma, by Şūkrī-i Bitlisī, 1524 (National Library of Israel, Ms. Yah. Ar. 1116).jpg | refs: none\nQ537923 | P17 country = Q79 (Egypt) | refs: none",
+  "lines": [
+   "Q537923 | label en = Battle of Ridaniya | label ar = معركة الريدانية",
+   "Q537923 | P585 point in time = 1517 | refs: none"
+  ],
+  "referenced": false
+ },
+ "kosovo-1389": {
+  "id": "kosovo-1389",
+  "dropped": null,
+  "qid": "Q179288",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q179288.json",
+  "label": "Battle of Kosovo",
+  "text": "Q179288 | label en = Battle of Kosovo | label ar = معركة قوصوة\nQ179288 | P31 instance of = Q178561 (battle) | refs: none\nQ179288 | P625 coordinate location = 42.6300, 21.1200 | refs: none\nQ179288 | P18 image = Battle of Kosovo, Adam Stefanović, 1870.jpg | refs: none\nQ179288 | P18 image = Facial Chronicle - b.10, p.299 - Battle of Kosovo (1389).png | refs: none\nQ179288 | P17 country = Q1246 (Kosovo) | refs: none\nQ179288 | P276 location = Q20988473 (Kosovo Field) | refs: none\nQ179288 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ179288 | P1343 described by source = Q124737632 (Armenian Soviet Encyclopedia, vol. 5) | page(s) = 611 | refs: none\nQ179288 | P585 point in time = 1389 | refs: none\nQ179288 | P361 part of = Q698985 (Ottoman Wars in Europe) | refs: none\nQ179288 | P710 participant = Q12560 (Ottoman Empire) | refs: none",
+  "lines": [
+   "Q179288 | label en = Battle of Kosovo | label ar = معركة قوصوة",
+   "Q179288 | P585 point in time = 1389 | refs: none"
+  ],
+  "referenced": false
+ },
+ "ankara-1402": {
+  "id": "ankara-1402",
+  "dropped": null,
+  "qid": "Q209387",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q209387.json",
+  "label": "Battle of Ankara",
+  "text": "Q209387 | label en = Battle of Ankara | label ar = معركة أنقرة\nQ209387 | P31 instance of = Q178561 (battle) | refs: none\nQ209387 | P18 image = Timur Review His Troops Before the Battle of Ankara, Zafarnama 1436.jpg | refs: none\nQ209387 | P625 coordinate location = 40.1500, 32.9500 | refs: none\nQ209387 | P585 point in time = 1402 | refs: none\nQ209387 | P276 location = Q6011484 (Çubuk Ovası) | refs: none\nQ209387 | P17 country = Q43 (Turkey) | refs: none\nQ209387 | P710 participant = Q12560 (Ottoman Empire) | refs: none\nQ209387 | P710 participant = Q484195 (Timurid Empire) | refs: none\nQ209387 | P710 participant = Q6845343 (Mihrabanids) | refs: none\nQ209387 | P710 participant = Q555994 (Aq Qoyunlu) | refs: none\nQ209387 | P710 participant = Q1324889 (Beylik of Germiyan) | refs: none\nQ209387 | P710 participant = Q1353404 (Principality of Kastrioti) | refs: none\nQ209387 | P710 participant = Q2273304 (Moravian Serbia) | refs: none\nQ209387 | P710 participant = Q16968402 (Zaharia family) | refs: none\nQ209387 | P710 participant = Q6275573 (Jonima family) | refs: none\nQ209387 | P710 participant = Q3623202 (District of Branković) | refs: none\nQ209387 | P710 participant = Q853309 (Anatolian beyliks) | refs: none\nQ209387 | P710 participant = Q9355820 (Qaraei) | refs: none\nQ209387 | P1343 described by source = Q4114391 (Sytin Military Encyclopedia) | refs: none\nQ209387 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ209387 | P361 part of = Q110425973 (Timurid invasion of the Ottoman Empire) | refs: none",
+  "lines": [
+   "Q209387 | label en = Battle of Ankara | label ar = معركة أنقرة",
+   "Q209387 | P585 point in time = 1402 | refs: none"
+  ],
+  "referenced": false
+ },
+ "badr": {
+  "id": "badr",
+  "dropped": null,
+  "qid": "Q486124",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q486124.json",
+  "label": "Battle of Badr",
+  "text": "Q486124 | label en = Battle of Badr | label ar = غزوة بدر\nQ486124 | P625 coordinate location = 23.7333, 38.7667 | refs: none\nQ486124 | P31 instance of = Q178561 (battle) | refs: none\nQ486124 | P18 image = Muhammad at Badr.jpg | refs: none\nQ486124 | P18 image = Battle of Badr.jpg | refs: none\nQ486124 | P18 image = Battle of Badr2.jpg | refs: none\nQ486124 | P18 image = غزوه بدر.ar.png | refs: none\nQ486124 | P18 image = Balami - Tarikhnama - The Battle of Badr - The death of Abu Jahl, and the casting of the Meccan dead into dry wells (cropped).jpg | refs: none\nQ486124 | P18 image = Badr Council.jpg | refs: none\nQ486124 | P18 image = Balami - Tarikhnama - The Battle of Badr - The angelic host is sent to assist the Muslims.jpg | refs: none\nQ486124 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ486124 | P1343 described by source = Q2617708 (Encyclopaedia of the Qur'ān) | reference URL = https://referenceworks.brillonline.com/entries/encyclopaedia-of-the-quran/badr-EQSIM_00041 | refs: none\nQ486124 | P1343 described by source = Q4115217 (Encyclopaedia Islamica) | reference URL = https://referenceworks.brillonline.com/entries/encyclopaedia-islamica/badr-COM_00000028 | refs: none\nQ486124 | P585 point in time = 624 | refs: none\nQ486124 | P276 location = Q27256 (Badr) | refs: none\nQ486124 | P276 location = Q169977 (Hejaz) | refs: none\nQ486124 | P276 location = Q31945 (Arabian Peninsula) | refs: none\nQ486124 | P361 part of = Q3249599 (battles of Muhammad) | refs: none\nQ486124 | P361 part of = Q642379 (history of Islam) | refs: none\nQ486124 | P361 part of = Q111939431 (Muslim–Quraysh War) | refs: none\nQ486124 | P710 participant = Q76821846 (first Islamic state) | refs: none\nQ486124 | P710 participant = Q5806 (Mecca) | religion or worldview = Q9163 (polytheism) | refs: none\nQ486124 | P17 country = Q851 (Saudi Arabia) | refs: none",
+  "lines": [
+   "Q486124 | label en = Battle of Badr | label ar = غزوة بدر",
+   "Q486124 | P585 point in time = 624 | refs: none"
+  ],
+  "referenced": false
+ },
+ "karbala": {
+  "id": "karbala",
+  "dropped": null,
+  "qid": "Q626058",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q626058.json",
+  "label": "Battle of Karbala",
+  "text": "Q626058 | label en = Battle of Karbala | label ar = معركة كربلاء\nQ626058 | P31 instance of = Q178561 (battle) | refs: none\nQ626058 | P18 image = Battle of Karbala.jpg | refs: none\nQ626058 | P625 coordinate location = 32.6153, 44.0314 | refs: none\nQ626058 | P276 location = Q199909 (Karbala) | refs: none\nQ626058 | P361 part of = Q3769089 (Second Fitna) | refs: none\nQ626058 | P585 point in time = 680 | refs: none\nQ626058 | P17 country = Q796 (Iraq) | refs: none",
+  "lines": [
+   "Q626058 | label en = Battle of Karbala | label ar = معركة كربلاء",
+   "Q626058 | P585 point in time = 680 | refs: none"
+  ],
+  "referenced": false
+ },
+ "sagrajas": {
+  "id": "sagrajas",
+  "dropped": null,
+  "qid": "Q392538",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q392538.json",
+  "label": "Battle of Sagrajas",
+  "text": "Q392538 | label en = Battle of Sagrajas | label ar = معركة الزلاقة\nQ392538 | P31 instance of = Q178561 (battle) | refs: none\nQ392538 | P361 part of = Q2993574 (Almoravid conquest of al-Andalus) | refs: none\nQ392538 | P18 image = Batalha de Zalaka - História de Portugal, popular e ilustrada.png | refs: none\nQ392538 | P625 coordinate location = 38.9231, -6.9014 | refs: none\nQ392538 | P276 location = Q15679 (Badajoz) | refs: none\nQ392538 | P585 point in time = 1086 | refs: none\nQ392538 | P710 participant = Q75613 (Almoravid dynasty) | refs: none\nQ392538 | P710 participant = Q217177 (taifa) | refs: none\nQ392538 | P17 country = Q29 (Spain) | refs: none",
+  "lines": [
+   "Q392538 | label en = Battle of Sagrajas | label ar = معركة الزلاقة",
+   "Q392538 | P585 point in time = 1086 | refs: none"
+  ],
+  "referenced": false
+ },
+ "dandanaqan": {
+  "id": "dandanaqan",
+  "dropped": null,
+  "qid": "Q26493",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26493.json",
+  "label": "Battle of Dandanaqan",
+  "text": "Q26493 | label en = Battle of Dandanaqan | label ar = معركة دانداناقان\nQ26493 | P625 coordinate location = 37.3919, 61.3454 | refs: none\nQ26493 | P31 instance of = Q178561 (battle) | refs: none\nQ26493 | P585 point in time = 1040 | refs: none\nQ26493 | P276 location = Q193325 (Merv) | sourcing circumstances = Q21818619 (near) | refs: none\nQ26493 | P18 image = Gaznaly-seljuk Dandanaqan.jpg | refs: none\nQ26493 | P361 part of = Q119726730 (Seljuk–Ghaznavid Wars) | refs: none\nQ26493 | P17 country = Q874 (Turkmenistan) | refs: none",
+  "lines": [
+   "Q26493 | label en = Battle of Dandanaqan | label ar = معركة دانداناقان",
+   "Q26493 | P585 point in time = 1040 | refs: none"
+  ],
+  "referenced": false
+ },
+ "baghdad": {
+  "id": "baghdad",
+  "dropped": null,
+  "qid": "Q1530",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1530.json",
+  "label": "Baghdad",
+  "text": "Q1530 | label en = Baghdad | label ar = بغداد\nQ1530 | P17 country = Q796 (Iraq) | start time = 1958 | refs: P5573 = 841; stated in = Q265049 (archINFORM)\nQ1530 | P17 country = Q12536 (Abbasid Caliphate) | end time = 1258 | start time = 762 | refs: none\nQ1530 | P17 country = Q149805 (Kingdom of Iraq) | end time = 1958 | start time = 1932 | refs: none\nQ1530 | P17 country = Q146720 (Mandatory Iraq) | end time = 1932 | start time = 1920 | refs: none\nQ1530 | P17 country = Q12560 (Ottoman Empire) | end time = 1920 | start time = 1639 | refs: none\nQ1530 | P17 country = Q178084 (Ilkhanate) | end time = 1401 | start time = 1258 | refs: none\nQ1530 | P17 country = Q866716 (Jalayirid Sultanate) | start time = 1401 | end time = 1411 | refs: none\nQ1530 | P17 country = Q324470 (Qara Qoyunlu) | start time = 1411 | end time = 1469 | refs: none\nQ1530 | P17 country = Q555994 (Aq Qoyunlu) | start time = 1469 | end time = 1508 | refs: none\nQ1530 | P17 country = Q18234383 (Safavid Iran) | start time = 1508 | end time = 1534 | refs: none\nQ1530 | P17 country = Q12560 (Ottoman Empire) | start time = 1534 | end time = 1621 | refs: none\nQ1530 | P17 country = Q18234383 (Safavid Iran) | end time = 1639 | start time = 1621 | refs: none\nQ1530 | P17 country = Q83891 (Sasanian Empire) | start time = 224 | end time = 651 | refs: none\nQ1530 | P17 country = Q273874 (Buyid dynasty) | start time = 945 | end time = 1055 | refs: none\nQ1530 | P625 coordinate location = 33.3153, 44.3661 | refs: none\nQ1530 | P31 instance of = Q1549591 (big city) | refs: none\nQ1530 | P31 instance of = Q51929311 (largest city) | refs: none\nQ1530 | P31 instance of = Q257391 (federal capital) | refs: none\nQ1530 | P571 inception = 762 | refs: stated in = Q43448886 (?); P1683 = Б. основан в 762 аббасидским халифом Майсуром, ... [ru]\nQ1530 | P131 located in the administrative territorial entity = Q191075 (Baghdad Governorate) | start time = 1958 | refs: none\nQ1530 | P131 located in the administrative territorial entity = Q149805 (Kingdom of Iraq) | start time = 1932 | end time = 1958 | refs: none\nQ1530 | P131 located in the administrative territorial entity = Q146720 (Mandatory Iraq) | start time = 1920 | end time = 1932 | refs: none\nQ1530 | P131 located in the administrative territorial entity = Q1585311 (Baghdad vilayet) | start time = 1864 | end time = 1920 | refs: none\nQ1530 | P131 located in the administrative territorial entity = Q3828224 (Baghdad eyalet) | start time = 1535 | end time = 1864 | refs: none\nQ1530 | P1705 native label = بغداد [ar] | refs: none\nQ1530 | P1448 official name = بغداد [ar] | refs: none\nQ1530 | P1343 described by source = Q20078554 (Great Soviet Encyclopedia (1926–1947)) | refs: none\nQ1530 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ1530 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ1530 | P1343 described by source = Q4114391 (Sytin Military Encyclopedia) | refs: none\nQ1530 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ1530 | P1343 described by source = Q1768721 (Gujin Tushu Jicheng) | refs: none\nQ1530 | P1343 described by source = Q4173137 (Jewish Encyclopedia of Brockhaus and Efron) | refs: none\nQ1530 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ1530 | P1343 described by source = Q20096917 (Encyclopædia Britannica Ninth Edition) | refs: none\nQ1530 | P1343 described by source = Q28763 (History of Ming) | refs: none\nQ1530 | P1343 described by source = Q1053256 (New History of Yuan) | refs: none\nQ1530 | P1343 described by source = Q16082057 (The New Student's Reference Work) | refs: none\nQ1530 | P1343 described by source = Q13028710 (Belarusian encyclopedia) | page(s) = 201 | refs: none\nQ1530 | P112 founded by = Q31066 (Al-Mansur) | refs: none\nQ1530 | P1365 replaces = Q192541 (Ctesiphon) | refs: none",
+  "lines": [
+   "Q1530 | label en = Baghdad | label ar = بغداد",
+   "Q1530 | P571 inception = 762 | refs: stated in = Q43448886 (?); P1683 = Б. основан в 762 аббасидским халифом Майсуром, ... [ru]"
+  ],
+  "referenced": true
+ },
+ "cairo": {
+  "id": "cairo",
+  "dropped": null,
+  "qid": "Q85",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q85.json",
+  "label": "Cairo",
+  "text": "Q85 | label en = Cairo | label ar = القاهرة\nQ85 | P17 country = Q79 (Egypt) | start time = 1922 | refs: P5573 = 15; stated in = Q265049 (archINFORM)\nQ85 | P17 country = Q11696332 (Medieval Egypt) | refs: none\nQ85 | P17 country = Q127861 (Khedivate of Egypt) | start time = 1882 | end time = 1914 | refs: none\nQ85 | P17 country = Q370173 (Sultanate of Egypt) | start time = 1914 | end time = 1922 | refs: none\nQ85 | P17 country = Q124943 (Kingdom of Egypt) | refs: none\nQ85 | P17 country = Q282428 (Mamluk Sultanate of Egypt) | refs: none\nQ85 | P17 country = Q12560 (Ottoman Empire) | end time = 1882 | refs: none\nQ85 | P31 instance of = Q1549591 (big city) | refs: none\nQ85 | P31 instance of = Q174844 (megacity) | refs: none\nQ85 | P31 instance of = Q51929311 (largest city) | refs: none\nQ85 | P31 instance of = Q200250 (metropolis) | refs: none\nQ85 | P31 instance of = Q15661340 (ancient city) | end time = unknown value | refs: none\nQ85 | P31 instance of = Q1200957 (tourist destination) | refs: none\nQ85 | P31 instance of = Q108178728 (national capital) | refs: none\nQ85 | P625 coordinate location = 30.0444, 31.2358 | refs: none\nQ85 | P131 located in the administrative territorial entity = Q30805 (Cairo Governorate) | start time = 1979 | refs: none\nQ85 | P131 located in the administrative territorial entity = Q127861 (Khedivate of Egypt) | start time = 1867 | end time = 1914 | refs: none\nQ85 | P131 located in the administrative territorial entity = Q370173 (Sultanate of Egypt) | start time = 1914 | end time = 1922 | refs: none\nQ85 | P131 located in the administrative territorial entity = Q491507 (Egypt eyalet) | start time = 1517 | end time = 1867 | refs: none\nQ85 | P18 image = Cairo Skyline (2020).jpg | refs: none\nQ85 | P571 inception = 969 | refs: none\nQ85 | P1705 native label = القاهرة [ar] | refs: none\nQ85 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ85 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ85 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ85 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ85 | P1343 described by source = Q19077875 (The American Cyclopædia) | refs: none\nQ85 | P1343 described by source = Q5375740 (Encyclopædia Britannica First Edition) | refs: none\nQ85 | P1448 official name = القاهرة [ar] | refs: none\nQ85 | P361 part of = Q463871 (Lower Egypt) | refs: none",
+  "lines": [
+   "Q85 | label en = Cairo | label ar = القاهرة",
+   "Q85 | P571 inception = 969 | refs: none"
+  ],
+  "referenced": false
+ },
+ "kairouan": {
+  "id": "kairouan",
+  "dropped": null,
+  "qid": "Q179570",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q179570.json",
+  "label": "Kairouan",
+  "text": "Q179570 | label en = Kairouan | label ar = القيروان\nQ179570 | P17 country = Q948 (Tunisia) | refs: P5573 = 8076; stated in = Q265049 (archINFORM)\nQ179570 | P31 instance of = Q41067667 (municipality of Tunisia) | refs: reference URL = https://www.qallwdall.com/%D8%B5%D9%88%D8%B1-%D8%B5%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1-%D9%88%D8%A3%D8%AC%D9%85%D9%84-%D8%B9%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%B1%D8%B3%D8%A7%D8%A6%D9%84-%D8%B5%D8%A8%D8%A7/, https://www.qallwdall.com/%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%A7%D8%B1%D8%A9-%D9%87%D9%84-%D9%87%D9%86%D8%A7%D9%83-%D9%88%D9%82%D8%AA-%D9%85%D8%AB%D8%A7%D9%84%D9%8A-%D9%84%D9%87%D8%A7%D8%9F/, https://www.qallwdall.com/%D9%84%D8%B9%D8%B4%D8%A7%D9%82-%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7-%D8%A3%D9%81%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%B1%D8%B9%D8%A8-%D8%AA%D8%B3%D8%A7%D8%B9%D8%AF-%D8%B9%D9%84%D9%89-%D8%A5%D9%86/, https://www.qallwdall.com/%D8%A3%D8%AC%D9%85%D9%84-%D9%88%D8%A3%D8%AC%D8%AF%D8%AF-%D8%A3%D8%BA%D8%A7%D9%86%D9%8A-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-2019/, https://www.qallwdall.com/%D8%A3%D8%B3%D9%87%D9%84-%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D9%84%D8%AD%D9%81%D8%B8-%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8-%D9%84%D9%84%D9%83%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%B5/, https://www.qallwdall.com/%d8%a3%d8%ac%d9%85%d9%84-%d8%a7%d8%b3%d9%85%d8%a7%d8%a1-%d8%a8%d9%86%d8%a7%d8%aa-%d9%88%d9%85%d8%b9%d8%a7%d9%86%d9%8a%d9%87%d8%a7-%d9%81%d9%8a-2019/, https://www.qallwdall.com/, https://tech.qallwdall.com/\nQ179570 | P18 image = View of Kairouan from the Minaret of the Great Mosque - Tunisia - 1899.jpg | refs: none\nQ179570 | P131 located in the administrative territorial entity = Q276574 (Kairouan Governorate) | refs: none\nQ179570 | P571 inception = 670 | refs: none\nQ179570 | P1705 native label = القيروان [ar] | refs: none\nQ179570 | P1705 native label = رابعة الثلاث [ar] | refs: reference URL = https://mawdoo3.com/%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA_%D8%B9%D9%86_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%82%D9%8A%D8%B1%D9%88%D8%A7%D9%86\nQ179570 | P1448 official name = القيروان [ar] | refs: none\nQ179570 | P112 founded by = Q423772 (Uqba ibn Nafi) | refs: none\nQ179570 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ179570 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ179570 | P1343 described by source = Q4173137 (Jewish Encyclopedia of Brockhaus and Efron) | refs: none\nQ179570 | P1343 described by source = Q19219752 (Meyers Konversations-Lexikon, 4th edition (1885–1890)) | refs: none\nQ179570 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ179570 | P1343 described by source = Q5375740 (Encyclopædia Britannica First Edition) | refs: none\nQ179570 | P1343 described by source = Q1029706 (New International Encyclopedia) | refs: none\nQ179570 | P625 coordinate location = 35.6833, 10.1000 | refs: none",
+  "lines": [
+   "Q179570 | label en = Kairouan | label ar = القيروان",
+   "Q179570 | P571 inception = 670 | refs: none"
+  ],
+  "referenced": false
+ },
+ "fustat": {
+  "id": "fustat",
+  "dropped": null,
+  "qid": "Q839456",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q839456.json",
+  "label": "El-Fustat",
+  "text": "Q839456 | label en = El-Fustat | label ar = الفسطاط\nQ839456 | P17 country = Q79 (Egypt) | refs: none\nQ839456 | P131 located in the administrative territorial entity = Q30805 (Cairo Governorate) | refs: none\nQ839456 | P625 coordinate location = 30.0050, 31.2375 | refs: reference URL = https://whc.unesco.org/en/list/89/multiple=1&unique_number=95\nQ839456 | P31 instance of = Q486972 (human settlement) | refs: none\nQ839456 | P31 instance of = Q2983893 (quarter) | refs: none\nQ839456 | P31 instance of = Q839954 (archaeological site) | refs: none\nQ839456 | P18 image = Fostat-329.jpg | refs: none\nQ839456 | P571 inception = 641 | refs: none\nQ839456 | P361 part of = Q1100964 (Islamic Cairo) | refs: none\nQ839456 | P576 dissolved, abolished or demolished date = 1168 | refs: none\nQ839456 | P1343 described by source = Q19219752 (Meyers Konversations-Lexikon, 4th edition (1885–1890)) | refs: none\nQ839456 | P1705 native label = الفسطاط‎ [ar] | refs: none",
+  "lines": [
+   "Q839456 | label en = El-Fustat | label ar = الفسطاط",
+   "Q839456 | P571 inception = 641 | refs: none"
+  ],
+  "referenced": false
+ },
+ "harun": {
+  "id": "harun",
+  "dropped": null,
+  "qid": "Q131002",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q131002.json",
+  "label": "Harun al-Rashid",
+  "text": "Q131002 | label en = Harun al-Rashid | label ar = هارون الرشيد\nQ131002 | P25 mother = Q642283 (Al-Khayzuran) | refs: none\nQ131002 | P22 father = Q293482 (Al-Mahdi) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118863096\nQ131002 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118863096\nQ131002 | P569 date of birth = 766 | refs: none\nQ131002 | P569 date of birth = 766 | refs: none\nQ131002 | P569 date of birth = 763 | refs: stated in = Q136450325 (Lex); P8313 = Harun_al-Rashid\nQ131002 | P31 instance of = Q5 (human) | refs: none\nQ131002 | P570 date of death = 809 | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Harun_al-Rashid || stated in = Q136450325 (Lex); P8313 = Harun_al-Rashid\nQ131002 | P18 image = Harun Al-Rashid and the World of the Thousand and One Nights.jpg | refs: none\nQ131002 | P19 place of birth = Q636188 (Ray) | refs: none\nQ131002 | P20 place of death = Q681427 (Tus) | refs: none\nQ131002 | P53 family = Q4437641 (Abbasids) | refs: none\nQ131002 | P140 religion or worldview = Q432 (Islam) | refs: none\nQ131002 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ131002 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ131002 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ131002 | P1343 described by source = Q8258 (One Thousand and One Nights) | refs: stated in = Q19025604 (A Short History of Astronomy)\nQ131002 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ131002 | P1343 described by source = Q4532135 (Encyclopedic Lexicon) | refs: none\nQ131002 | P1343 described by source = Q20078554 (Great Soviet Encyclopedia (1926–1947)) | refs: none\nQ131002 | P1343 described by source = Q16082057 (The New Student's Reference Work) | refs: none\nQ131002 | P1343 described by source = Q124737633 (Armenian Soviet Encyclopedia, vol. 6) | page(s) = 323 | refs: none\nQ131002 | P1343 described by source = Q1547546 (Zedler, Großes vollständiges Universallexicon aller Wissenschaften und Künste) | refs: none\nQ131002 | P1343 described by source = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)) | page(s) = 62 | refs: none\nQ131002 | P39 position held = Q28541943 (Abbasid caliph) | start time = 786 | replaces = Q293490 (Al-Hadi) | end time = 809 | replaced by = Q293495 (Al-Amin) | refs: none\nQ131002 | P106 occupation = Q82955 (politician) | refs: none\nQ131002 | P106 occupation = Q49757 (poet) | refs: P3452 = Q111381540 (Aldiwan)\nQ131002 | P106 occupation = Q65997 (caliph) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118863096\nQ131002 | P1559 name in native language = هَارُون الرَشِيد [ar] | refs: none",
+  "lines": [
+   "Q131002 | label en = Harun al-Rashid | label ar = هارون الرشيد",
+   "Q131002 | P570 date of death = 809 | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Harun_al-Rashid || stated in = Q136450325 (Lex); P8313 = Harun_al-Rashid"
+  ],
+  "referenced": true
+ },
+ "mamun": {
+  "id": "mamun",
+  "dropped": null,
+  "qid": "Q61056",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q61056.json",
+  "label": "al-Maʾmun",
+  "text": "Q61056 | label en = al-Maʾmun | label ar = عبد الله المأمون\nQ61056 | P22 father = Q131002 (Harun al-Rashid) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118847686\nQ61056 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q46002746 (Dictionary of African Biography)\nQ61056 | P140 religion or worldview = Q432 (Islam) | refs: none\nQ61056 | P53 family = Q4437641 (Abbasids) | refs: none\nQ61056 | P31 instance of = Q5 (human) | refs: stated in = Q1798125 (LIBRIS); P5587 = vs68b3jd2qs4z91; publication date = 2012\nQ61056 | P569 date of birth = 786 | refs: none\nQ61056 | P569 date of birth = 786 | sourcing circumstances = Q106419137 (specified date of Islamic calendar) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 142; P478 = 4 || stated in = Q136450325 (Lex); P8313 = al-Mamun\nQ61056 | P570 date of death = 833 | refs: none\nQ61056 | P570 date of death = 833 | sourcing circumstances = Q106419137 (specified date of Islamic calendar) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 142; P478 = 4 || stated in = Q136450325 (Lex); P8313 = al-Mamun\nQ61056 | P19 place of birth = Q1530 (Baghdad) | refs: none\nQ61056 | P20 place of death = Q134287 (Tarsus) | refs: none\nQ61056 | P1559 name in native language = عبدالله المأمون [ar] | refs: none\nQ61056 | P1559 name in native language = عبد الله بن هارون الرشيد [ar] | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 142; P478 = 4\nQ61056 | P25 mother = Q107323710 (Marajil) | refs: none\nQ61056 | P1343 described by source = Q20078554 (Great Soviet Encyclopedia (1926–1947)) | refs: none\nQ61056 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ61056 | P1343 described by source = Q46002746 (Dictionary of African Biography) | refs: none\nQ61056 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ61056 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ61056 | P1343 described by source = Q19077875 (The American Cyclopædia) | refs: none\nQ61056 | P1343 described by source = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)) | page(s) = 142 | refs: none\nQ61056 | P106 occupation = Q901402 (geographer) | refs: none\nQ61056 | P106 occupation = Q49757 (poet) | refs: P3452 = Q111381540 (Aldiwan)\nQ61056 | P106 occupation = Q65997 (caliph) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118847686\nQ61056 | P39 position held = Q28541943 (Abbasid caliph) | start time = 813 | end time = 833 | replaced by = Q284550 (Al-Mu'tasim) | replaces = Q293495 (Al-Amin) | refs: none\nQ61056 | P18 image = Khalili Collection Islamic Art av 107.jpg | refs: none\nQ61056 | P1344 participant in = Q7509846 (Siege of Baghdad (812-813)) | refs: none",
+  "lines": [
+   "Q61056 | label en = al-Maʾmun | label ar = عبد الله المأمون",
+   "Q61056 | P570 date of death = 833 | refs: none",
+   "Q61056 | P570 date of death = 833 | sourcing circumstances = Q106419137 (specified date of Islamic calendar) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 142; P478 = 4 || stated in = Q136450325 (Lex); P8313 = al-Mamun"
+  ],
+  "referenced": true
+ },
+ "saladin": {
+  "id": "saladin",
+  "dropped": null,
+  "qid": "Q8581",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8581.json",
+  "label": "Saladin",
+  "text": "Q8581 | label en = Saladin | label ar = صلاح الدين الأيوبي\nQ8581 | P19 place of birth = Q109260815 (Tikrit Castle) | location = Q165444 (Tikrit) | country = Q12536 (Abbasid Caliphate) | refs: reference URL = http://www.theguardian.com/world/2003/mar/20/iraq.rorymccarthy || reference URL = http://www.britannica.com/EBchecked/topic/595715/Tikrit || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Saladin\nQ8581 | P20 place of death = Q3766 (Damascus) | country = Q63135869 (Ayyubid Sultanate) | refs: stated in = Q36578 (Integrated Authority File) || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Saladin\nQ8581 | P570 date of death = 1193 | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Saladin; P1810 = Saladin || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Saladin || stated in = Q136450325 (Lex); P8313 = Saladin\nQ8581 | P569 date of birth = 1138 | refs: stated in = Q1165538 (Nationalencyklopedin); P3222 = saladin; P1810 = Saladin\nQ8581 | P569 date of birth = 1137 | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Saladin || stated in = Q136450325 (Lex); P8313 = Saladin\nQ8581 | P53 family = Q180114 (Ayyubid dynasty) | refs: none\nQ8581 | P140 religion or worldview = Q432 (Islam) | refs: stated in = Q53673330 (The Fatimid Vizierate, 979–1172); page(s) = 170\nQ8581 | P140 religion or worldview = Q483654 (Sunni Islam) | refs: none\nQ8581 | P1559 name in native language = صلاح الدين الأيوبي [ar] | refs: none\nQ8581 | P39 position held = Q52770826 (Vizier of the Fatimid Caliphate) | start time = 1169 | end time = 1174 | replaces = Q379886 (Shirkuh) | refs: stated in = Q53673330 (The Fatimid Vizierate, 979–1172); page(s) = 170\nQ8581 | P39 position held = Q4115925 (Sultan of Egypt) | start time = 1169 | end time = 1193 | replaced by = Q249058 (Al-Aziz Uthman) | replaces = Q286460 (Al-Adid) | refs: none\nQ8581 | P39 position held = Q28478697 (Sultan of Damascus) | start time = 1174 | end time = 1193 | replaced by = Q767220 (Al-Afdal ibn Salah ad-Din) | replaces = Q285519 (As-Salih Ismail al-Malik) | refs: none\nQ8581 | P39 position held = Q53709195 (emir of Aleppo) | start time = 1183 | end time = 1193 | replaced by = Q287039 (Az-Zahir Ghazi) | replaces = Q3148862 (Imad ad-Din Zengi II) | refs: none\nQ8581 | P39 position held = Q54826155 (emir of Kerak) | start time = 1188 | end time = 1188 | replaced by = Q285133 (Al-Adil I) | refs: none\nQ8581 | P39 position held = Q166382 (Amir) | start time = 1185 | end time = 1193 | refs: none\nQ8581 | P22 father = Q735636 (Najm ad-Din Ayyub) | refs: none\nQ8581 | P106 occupation = Q47064 (military personnel) | refs: none\nQ8581 | P106 occupation = Q132050 (governor) | refs: none\nQ8581 | P106 occupation = Q166382 (Amir) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118604988\nQ8581 | P106 occupation = Q43292 (sultan) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118604988\nQ8581 | P106 occupation = Q12097 (king) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 220; P478 = 8\nQ8581 | P106 occupation = Q1402561 (military leader) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 220; P478 = 8\nQ8581 | P1343 described by source = Q46002746 (Dictionary of African Biography) | refs: none\nQ8581 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ8581 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ8581 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ8581 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ8581 | P1343 described by source = Q124737637 (Armenian Soviet Encyclopedia, vol. 10) | page(s) = 116 | refs: none\nQ8581 | P1343 described by source = Q115653803 (Africa: An Encyclopedic Reference) | refs: none\nQ8581 | P1343 described by source = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)) | page(s) = 220 | refs: none\nQ8581 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q46002746 (Dictionary of African Biography) || stated in = Q36578 (Integrated Authority File); P227 = 118604988\nQ8581 | P31 instance of = Q5 (human) | refs: none\nQ8581 | P25 mother = Q87417492 (Sitt al-Mulk Fatma Khatun) | refs: none\nQ8581 | P18 image = Al-Nasir I Salah al-Din Yusuf (Saladin). AH 564-589 (1169-1193 CE) Æ Dirham (30.1mm, 13.28 g, 6h). Without mint-name. Dated AH 586 (AD 1190-91). Sultan sitting facing, cross-legged, on high-backed throne (obverse).jpg | refs: none",
+  "lines": [
+   "Q8581 | label en = Saladin | label ar = صلاح الدين الأيوبي",
+   "Q8581 | P570 date of death = 1193 | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Saladin; P1810 = Saladin || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Saladin || stated in = Q136450325 (Lex); P8313 = Saladin"
+  ],
+  "referenced": true
+ },
+ "ibn-khaldun": {
+  "id": "ibn-khaldun",
+  "dropped": null,
+  "qid": "Q9294",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9294.json",
+  "label": "Ibn Khaldun",
+  "text": "Q9294 | label en = Ibn Khaldun | label ar = ابن خلدون\nQ9294 | P19 place of birth = Q3572 (Tunis) | refs: stated in = Q36578 (Integrated Authority File) || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Ibn_Khaldun\nQ9294 | P20 place of death = Q85 (Cairo) | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Ibn_Khaldun\nQ9294 | P569 date of birth = 1332 | refs: reference URL = http://apnaorg.com/books/english/ibn-e-khuldun/ibn-e-khuldun.pdf || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Ibn_Khaldun\nQ9294 | P569 date of birth = 1332 | sourcing circumstances = Q106419137 (specified date of Islamic calendar) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 330; P478 = 3\nQ9294 | P570 date of death = 1406 | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Ibn_Khaldun\nQ9294 | P570 date of death = 1406 | sourcing circumstances = Q106419137 (specified date of Islamic calendar) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 330; P478 = 3\nQ9294 | P31 instance of = Q5 (human) | refs: stated in = Q19938912 (BnF authorities); P268 = 119081451 || stated in = Q50358336 (datos.bne.es); P950 = XX1059103\nQ9294 | P140 religion or worldview = Q432 (Islam) | refs: none\nQ9294 | P18 image = Bust of Ibn Khaldun (Casbah of Bejaia, Algeria).jpg | refs: none\nQ9294 | P106 occupation = Q4773904 (anthropologist) | refs: none\nQ9294 | P106 occupation = Q201788 (historian) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118639773 || stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 330; P478 = 3\nQ9294 | P106 occupation = Q16533 (judge) | refs: none\nQ9294 | P106 occupation = Q18814623 (autobiographer) | refs: none\nQ9294 | P106 occupation = Q2306091 (sociologist) | refs: none\nQ9294 | P106 occupation = Q188094 (economist) | refs: none\nQ9294 | P106 occupation = Q4964182 (philosopher) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118639773 || stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 330; P478 = 3\nQ9294 | P106 occupation = Q82955 (politician) | refs: P3452 = Q7030992 (Category:Tunisian politicians)\nQ9294 | P106 occupation = Q36180 (writer) | refs: stated in = Q19098835 (Library of the World's Best Literature)\nQ9294 | P106 occupation = Q49757 (poet) | refs: P3452 = Q111381540 (Aldiwan)\nQ9294 | P106 occupation = Q1234713 (theologian) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118639773\nQ9294 | P106 occupation = Q16012028 (legal scholar) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118639773\nQ9294 | P106 occupation = Q15319501 (social scientist) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 330; P478 = 3\nQ9294 | P1559 name in native language = عبد الرحمٰن بن مُحمَّد بن خلدون الحضرمي [ar] | refs: none\nQ9294 | P1559 name in native language = عبد الرحمن بن محمد بن محمد، ابن خلدون أبو زيد [ar] | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 330; P478 = 3\nQ9294 | P1343 described by source = Q46002746 (Dictionary of African Biography) | refs: none\nQ9294 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ9294 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ9294 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ9294 | P1343 described by source = Q19098835 (Library of the World's Best Literature) | refs: reference URL = https://www.bartleby.com/library/bios/index9.html\nQ9294 | P1343 described by source = Q115653803 (Africa: An Encyclopedic Reference) | refs: none\nQ9294 | P1343 described by source = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)) | page(s) = 330 | refs: none\nQ9294 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q19938912 (BnF authorities); P268 = 119081451 || stated in = Q46002746 (Dictionary of African Biography) || stated in = Q36578 (Integrated Authority File); P227 = 118639773",
+  "lines": [
+   "Q9294 | label en = Ibn Khaldun | label ar = ابن خلدون",
+   "Q9294 | P570 date of death = 1406 | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Ibn_Khaldun",
+   "Q9294 | P570 date of death = 1406 | sourcing circumstances = Q106419137 (specified date of Islamic calendar) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 330; P478 = 3"
+  ],
+  "referenced": true
+ },
+ "avicenna": {
+  "id": "avicenna",
+  "dropped": null,
+  "qid": "Q8011",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8011.json",
+  "label": "Avicenna",
+  "text": "Q8011 | label en = Avicenna | label ar = ابن سينا\nQ8011 | P569 date of birth = 980 | sourcing circumstances = Q5727902 (circa) | refs: stated in = Q24327404 (?) || stated in = Q24910614 (?) || stated in = Q28070729 (?) || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Avicenna\nQ8011 | P569 date of birth = 980 | sourcing circumstances = Q106419137 (specified date of Islamic calendar) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); P478 = 2; page(s) = 241 || stated in = Q108895273 (HMML Authority File)\nQ8011 | P570 date of death = 1037 | refs: none\nQ8011 | P570 date of death = 1037 | refs: stated in = Q24327404 (?) || stated in = Q24910614 (?) || stated in = Q28070729 (?) || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Avicenna\nQ8011 | P570 date of death = 1037 | sourcing circumstances = Q106419137 (specified date of Islamic calendar) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); P478 = 2; page(s) = 241 || stated in = Q108895273 (HMML Authority File)\nQ8011 | P31 instance of = Q5 (human) | refs: stated in = Q1798125 (LIBRIS); P5587 = 1zcf8x4k27cjsb2; publication date = 2015 || stated in = Q108895273 (HMML Authority File)\nQ8011 | P20 place of death = Q28587 (Hamadan) | country = Q928936 (Kakuyids) | refs: stated in = Q24327404 (?) || stated in = Q36578 (Integrated Authority File) || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Avicenna\nQ8011 | P19 place of birth = Q4072887 (Afshona) | located in the administrative territorial entity = Q183324 (Transoxiana) | country = Q12150341 (Samanid Empire) | refs: stated in = Q24327404 (?) || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Avicenna\nQ8011 | P106 occupation = Q4964182 (philosopher) | refs: stated in = Q1373513 (NNDB); P1263 = 631/000097340 || stated in = Q36578 (Integrated Authority File); P227 = 118505254\nQ8011 | P106 occupation = Q49757 (poet) | refs: none\nQ8011 | P106 occupation = Q11063 (astronomer) | refs: reference URL = http://www.tandfonline.com/doi/full/10.1080/00131911.2012.668873 || reference URL = http://www.tandfonline.com/doi/pdf/10.1080/00131911.2012.668873\nQ8011 | P106 occupation = Q39631 (physician) | refs: reference URL = http://www.worldatlas.com/webimage/countrys/asia/uzbekistan/uzfamous.htm || stated in = Q1373513 (NNDB); P1263 = 631/000097340 || reference URL = http://www.infoplease.com/biography/philosophers.html || stated in = Q36578 (Integrated Authority File); P227 = 118505254\nQ8011 | P106 occupation = Q16031530 (music theorist) | refs: none\nQ8011 | P106 occupation = Q169470 (physicist) | refs: reference URL = http://www.glewengineering.com/blog/bid/94319/Engineering-in-the-Kitchen-Refrigeration-and-Thermal-Management || reference URL = http://democracy-handbook.org/wiki/index.php?title=Islam_-_Rise_and_Fall || reference URL = http://www.chicagocrescent.com/crescent/newsDetail2010.php?newsID=20560\nQ8011 | P106 occupation = Q170790 (mathematician) | refs: reference URL = http://www-history.mcs.st-and.ac.uk/Mathematicians/Avicenna.html || reference URL = http://www.unesco.org/science/wcs/newsletter/newsletter_full_texts.html\nQ8011 | P106 occupation = Q593644 (chemist) | refs: reference URL = http://www.marxists.org/archive/malaka/1948-Philosophy.htm || reference URL = http://muslimheritage.com/topics/default.cfm?ArticleID=1149 || reference URL = http://www.tebyan.net/newindex.aspx?pid=100043\nQ8011 | P106 occupation = Q5403434 (ethicist) | refs: none\nQ8011 | P106 occupation = Q1999841 (Islamic jurist) | refs: none\nQ8011 | P106 occupation = Q36180 (writer) | refs: stated in = Q19098835 (Library of the World's Best Literature)\nQ8011 | P106 occupation = Q270141 (polymath) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118505254\nQ8011 | P18 image = Avicenna Portrait on Silver Vase - Museum at BuAli Sina (Avicenna) Mausoleum - Hamadan - Western Iran (7423560860).jpg | refs: none\nQ8011 | P18 image = Pursina.jpg | refs: none\nQ8011 | P140 religion or worldview = Q432 (Islam) | refs: reference URL = https://www.jstor.org/stable/25802612\nQ8011 | P1343 described by source = Q302556 (The Catholic Encyclopedia) | refs: none\nQ8011 | P1343 described by source = Q20961706 (Infernal Dictionary, 6th ed.) | refs: none\nQ8011 | P1343 described by source = Q4173137 (Jewish Encyclopedia of Brockhaus and Efron) | refs: none\nQ8011 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ8011 | P1343 described by source = Q20078554 (Great Soviet Encyclopedia (1926–1947)) | refs: none\nQ8011 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ8011 | P1343 described by source = Q20096917 (Encyclopædia Britannica Ninth Edition) | refs: none\nQ8011 | P1343 described by source = Q51955019 (BEIC Digital Library) | refs: P958 = Avicenna 980-1037; reference URL = http://digitale.beic.it/primo_library/libweb/action/search.do?fn=search&vid=BEIC&vl%283134987UI0%29=creator&vl%28freeText0%29=Avicenna\nQ8011 | P1343 described by source = Q2041543 (Otto's encyclopedia) | refs: P3452 = Q60347168 (?)\nQ8011 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ8011 | P1343 described by source = Q19098835 (Library of the World's Best Literature) | refs: reference URL = https://www.bartleby.com/library/bios/index9.html\nQ8011 | P1343 described by source = Q56260657 (?) | refs: none\nQ8011 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ8011 | P1343 described by source = Q123560817 (Armenian Soviet Encyclopedia, vol. 1) | page(s) = 44 | refs: none\nQ8011 | P1343 described by source = Q4532138 (Granat Encyclopedic Dictionary) | refs: none\nQ8011 | P1343 described by source = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)) | page(s) = 241 | refs: none\nQ8011 | P1343 described by source = Q13028710 (Belarusian encyclopedia) | page(s) = 64 | refs: none\nQ8011 | P2348 time period = Q745799 (Islamic Golden Age) | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = topic/education; reference URL = https://www.britannica.com/topic/education\nQ8011 | P2348 time period = Q105605371 (Shi'a Century) | refs: none\nQ8011 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118505254\nQ8011 | P39 position held = Q175240 (vizier) | country = Q273874 (Buyid dynasty) | start time = 1024 | end time = 1037 | refs: none\nQ8011 | P1559 name in native language = ابن سینا [fa] | refs: none\nQ8011 | P1559 name in native language = الحسين بن عبد الله بن سينا [ar] | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); P478 = 2; page(s) = 241",
+  "lines": [
+   "Q8011 | label en = Avicenna | label ar = ابن سينا",
+   "Q8011 | P570 date of death = 1037 | refs: none",
+   "Q8011 | P570 date of death = 1037 | refs: stated in = Q24327404 (?) || stated in = Q24910614 (?) || stated in = Q28070729 (?) || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Avicenna",
+   "Q8011 | P570 date of death = 1037 | sourcing circumstances = Q106419137 (specified date of Islamic calendar) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); P478 = 2; page(s) = 241 || stated in = Q108895273 (HMML Authority File)"
+  ],
+  "referenced": true
+ },
+ "ghazali": {
+  "id": "ghazali",
+  "dropped": null,
+  "qid": "Q9546",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q9546.json",
+  "label": "Al-Ghazali",
+  "text": "Q9546 | label en = Al-Ghazali | label ar = أبو حامد الغزالي\nQ9546 | P106 occupation = Q4964182 (philosopher) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118537938 || stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 22; P478 = 7\nQ9546 | P106 occupation = Q12270170 (mutakallim) | refs: none\nQ9546 | P106 occupation = Q18814623 (autobiographer) | refs: none\nQ9546 | P106 occupation = Q49757 (poet) | refs: P3452 = Q111381540 (Aldiwan)\nQ9546 | P106 occupation = Q1999841 (Islamic jurist) | refs: none\nQ9546 | P106 occupation = Q124634459 (journal editor) | refs: stated in = Q107011779 (Tārīkh al-Ṣiḥāfah al-ʿArabīyah) || reference URL = https://projectjaraid.github.io\nQ9546 | P106 occupation = Q1930187 (journalist) | refs: stated in = Q107011779 (Tārīkh al-Ṣiḥāfah al-ʿArabīyah) || reference URL = https://projectjaraid.github.io\nQ9546 | P106 occupation = Q2892720 (Sufi) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118537938 || stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 22; P478 = 7\nQ9546 | P106 occupation = Q1234713 (theologian) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118537938\nQ9546 | P19 place of birth = Q681427 (Tus) | refs: stated in = Q1139550 (Encyclopædia Iranica); P3021 = gazali-i-biography || stated in = Q1145236 (Encyclopaedia of Islam); publication date = 1991; P478 = 2; page(s) = 1038\nQ9546 | P20 place of death = Q681427 (Tus) | refs: stated in = Q1139550 (Encyclopædia Iranica); P3021 = gazali-i-biography\nQ9546 | P31 instance of = Q5 (human) | refs: stated in = Q19938912 (BnF authorities); P268 = 11904478v\nQ9546 | P569 date of birth = 1058 | refs: stated in = Q80214076 (?); sourcing circumstances = Q106419137 (specified date of Islamic calendar) || stated in = Q19938912 (BnF authorities); P268 = 11904478v\nQ9546 | P569 date of birth = 1056 | sourcing circumstances = Q5727902 (circa) | refs: stated in = Q140694416 (Archive.org); P724 = frank-griffel-al-ghazalis-philosophical-theology; page(s) = 23-25\nQ9546 | P570 date of death = 1111 | refs: none\nQ9546 | P570 date of death = 1111 | refs: stated in = Q80214076 (?); sourcing circumstances = Q106419137 (specified date of Islamic calendar)\nQ9546 | P140 religion or worldview = Q432 (Islam) | refs: none\nQ9546 | P140 religion or worldview = Q483654 (Sunni Islam) | refs: none\nQ9546 | P140 religion or worldview = Q9603 (Sufism) | refs: none\nQ9546 | P140 religion or worldview = Q539918 (Ash'ari) | refs: reference URL = https://www.lesclesdumoyenorient.com/Al-Ghazali-1-Un-philosophe-ash.html || reference URL = https://openaccess.uoc.edu/bitstream/10609/54442/6/La%20pens%C3%A9e%20classique%20arabe_Module5_L%27ash%27arisme%20apr%C3%A8s%20al-Ash%27ari.pdf\nQ9546 | P27 country of citizenship = Q3708094 (Seljuk Empire) | refs: none\nQ9546 | P18 image = أبو حامد الغزالي.png | refs: none\nQ9546 | P1343 described by source = Q12390152 (Gran Enciclopedia Galega Silverio Cañada) | refs: none\nQ9546 | P1343 described by source = Q4173137 (Jewish Encyclopedia of Brockhaus and Efron) | refs: none\nQ9546 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ9546 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ9546 | P1343 described by source = Q1509493 (Georgian Soviet Encyclopedia) | page(s) = 581 | refs: none\nQ9546 | P1343 described by source = Q20078554 (Great Soviet Encyclopedia (1926–1947)) | refs: none\nQ9546 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ9546 | P1343 described by source = Q18517268 (Islamskiy entsiklopedicheskiy slovar') | refs: none\nQ9546 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ9546 | P1343 described by source = Q1029706 (New International Encyclopedia) | refs: none\nQ9546 | P1343 described by source = Q20078554 (Great Soviet Encyclopedia (1926–1947)) | refs: none\nQ9546 | P1343 described by source = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)) | page(s) = 22 | refs: none\nQ9546 | P1559 name in native language = أبو حامد محمد بن محمد الغزالي [ar] | refs: none\nQ9546 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q19938912 (BnF authorities); P268 = 11904478v || stated in = Q36578 (Integrated Authority File); P227 = 118537938",
+  "lines": [
+   "Q9546 | label en = Al-Ghazali | label ar = أبو حامد الغزالي",
+   "Q9546 | P570 date of death = 1111 | refs: none",
+   "Q9546 | P570 date of death = 1111 | refs: stated in = Q80214076 (?); sourcing circumstances = Q106419137 (specified date of Islamic calendar)"
+  ],
+  "referenced": true
+ },
+ "ibn-battuta": {
+  "id": "ibn-battuta",
+  "dropped": null,
+  "qid": "Q7331",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7331.json",
+  "label": "Ibn Battuta",
+  "text": "Q7331 | label en = Ibn Battuta | label ar = ابن بطوطة\nQ7331 | P19 place of birth = Q126148 (Tangier) | refs: stated in = Q84087675 (Dizionario di Storia); P6404 = ibn-battuta; P1810 = Ibn Battuta; publication date = 2010\nQ7331 | P106 occupation = Q11900058 (explorer) | refs: none\nQ7331 | P106 occupation = Q901402 (geographer) | refs: none\nQ7331 | P106 occupation = Q36180 (writer) | refs: stated in = Q19098835 (Library of the World's Best Literature)\nQ7331 | P106 occupation = Q1734662 (cartographer) | refs: none\nQ7331 | P106 occupation = Q217029 (qadi) | refs: none\nQ7331 | P106 occupation = Q215536 (merchant) | refs: none\nQ7331 | P106 occupation = Q1999841 (Islamic jurist) | refs: none\nQ7331 | P31 instance of = Q5 (human) | refs: stated in = Q19938912 (BnF authorities); P268 = 11908143b\nQ7331 | P140 religion or worldview = Q432 (Islam) | refs: none\nQ7331 | P569 date of birth = 1304 | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Ibn-Battuta || stated in = Q19909792 (Chuvash encyclopedia) || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Ibn_Battuta\nQ7331 | P570 date of death = 1368 | sourcing circumstances = Q5727902 (circa) | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Ibn_Battuta\nQ7331 | P570 date of death = 1369 | refs: stated in = Q84682392 (1911 Encyclopædia Britannica/Ibn Batuta)\nQ7331 | P570 date of death = 1377 | refs: stated in = Q19909792 (Chuvash encyclopedia)\nQ7331 | P570 date of death = 1378 | refs: reference URL = https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Ibn_Batuta\nQ7331 | P20 place of death = Q80985 (Fez) | refs: stated in = Q84087675 (Dizionario di Storia); P6404 = ibn-battuta; P1810 = Ibn Battuta; publication date = 2010\nQ7331 | P18 image = Bust of Ibn Battuta at Ibn Battuta museum.jpg | refs: none\nQ7331 | P1559 name in native language = مُحمَّد بن عبد الله بن مُحمَّد اللواتي الطنجي [ar] | refs: none\nQ7331 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ7331 | P1343 described by source = Q46002746 (Dictionary of African Biography) | refs: none\nQ7331 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ7331 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ7331 | P1343 described by source = Q19098835 (Library of the World's Best Literature) | refs: reference URL = https://www.bartleby.com/library/bios/index9.html\nQ7331 | P1343 described by source = Q125766454 (Great journeys: travel the world's most spectacular routes) | page(s) = 90-93 | refs: none\nQ7331 | P1343 described by source = Q115653803 (Africa: An Encyclopedic Reference) | refs: none\nQ7331 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q54919 (Virtual International Authority File); P214 = 90635782 || stated in = Q19938912 (BnF authorities); P268 = 11908143b || stated in = Q46002746 (Dictionary of African Biography)",
+  "lines": [
+   "Q7331 | label en = Ibn Battuta | label ar = ابن بطوطة",
+   "Q7331 | P569 date of birth = 1304 | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Ibn-Battuta || stated in = Q19909792 (Chuvash encyclopedia) || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Ibn_Battuta"
+  ],
+  "referenced": true
+ },
+ "abd-al-rahman-1": {
+  "id": "abd-al-rahman-1",
+  "dropped": null,
+  "qid": "Q29000",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q29000.json",
+  "label": "Abd ar-Rahman I",
+  "text": "Q29000 | label en = Abd ar-Rahman I | label ar = عبد الرحمن الداخل\nQ29000 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q36578 (Integrated Authority File); P227 = 121026019\nQ29000 | P22 father = Q6646622 (Mu'awiyah ibn Hisham) | refs: none\nQ29000 | P20 place of death = Q5818 (Córdoba) | refs: stated in = Q36578 (Integrated Authority File); P227 = 121026019\nQ29000 | P53 family = Q16122824 (Umayyad of Córdoba) | refs: none\nQ29000 | P569 date of birth = 731 | instance of = Q26961029 (statement with Gregorian date earlier than 1584) | refs: stated in = Q36578 (Integrated Authority File); P227 = 121026019 || stated in = Q27582107 (?)\nQ29000 | P569 date of birth = 731 | refs: none\nQ29000 | P570 date of death = 788 | instance of = Q26961029 (statement with Gregorian date earlier than 1584) | refs: stated in = Q36578 (Integrated Authority File); P227 = 121026019 || stated in = Q1798125 (LIBRIS); P906 = 259999; P1810 = Abd ar-Raḥman I\nQ29000 | P31 instance of = Q5 (human) | refs: stated in = Q1798125 (LIBRIS); reference URL = https://librisogisering/31fhl7hm4s08kw8; publication date = 2012\nQ29000 | P39 position held = Q14565744 (emir of Cordoba) | start time = 756 | end time = 788 | replaced by = Q348593 (Hisham I of Córdoba) | replaces = Q958303 (Yusuf ibn Abd al-Rahman al-Fihri) | refs: none\nQ29000 | P140 religion or worldview = Q483654 (Sunni Islam) | refs: none\nQ29000 | P1343 described by source = Q4114391 (Sytin Military Encyclopedia) | refs: none\nQ29000 | P1343 described by source = Q4532135 (Encyclopedic Lexicon) | refs: none\nQ29000 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ29000 | P1343 described by source = Q19219752 (Meyers Konversations-Lexikon, 4th edition (1885–1890)) | refs: none\nQ29000 | P1343 described by source = Q19047539 (Collier's New Encyclopedia, 1921) | refs: none\nQ29000 | P1343 described by source = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)) | page(s) = 338 | refs: none\nQ29000 | P1343 described by source = Q13028710 (Belarusian encyclopedia) | refs: P478 = 1; page(s) = 18; P1476 = АБДАРАХМАН I [be]; P123 = Q14271902 (Belarusian Petrus Brouka Encyclopedia)\nQ29000 | P106 occupation = Q82955 (politician) | refs: none\nQ29000 | P106 occupation = Q166382 (Amir) | refs: none\nQ29000 | P106 occupation = Q1402561 (military leader) | refs: none\nQ29000 | P106 occupation = Q901 (scientist) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 338; P478 = 3\nQ29000 | P106 occupation = Q132050 (governor) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 338; P478 = 3\nQ29000 | P19 place of birth = Q3766 (Damascus) | refs: stated in = Q36578 (Integrated Authority File); P227 = 121026019\nQ29000 | P18 image = Abd ar-Rahman I.jpg | refs: none\nQ29000 | P112 founded by = Q1337854 (Emirate of Córdoba) | refs: reference URL = https://www.worldhistory.org/trans/es/1-17742/abd-al-rahman-i/\nQ29000 | P1559 name in native language = عبد الرحمن بن معاوية بن هشام بن عبد الملك بن مروان [ar] | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 338; P478 = 3",
+  "lines": [
+   "Q29000 | label en = Abd ar-Rahman I | label ar = عبد الرحمن الداخل",
+   "Q29000 | P570 date of death = 788 | instance of = Q26961029 (statement with Gregorian date earlier than 1584) | refs: stated in = Q36578 (Integrated Authority File); P227 = 121026019 || stated in = Q1798125 (LIBRIS); P906 = 259999; P1810 = Abd ar-Raḥman I"
+  ],
+  "referenced": true
+ },
+ "mehmed-2": {
+  "id": "mehmed-2",
+  "dropped": null,
+  "qid": "Q34503",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q34503.json",
+  "label": "Mehmed II",
+  "text": "Q34503 | label en = Mehmed II | label ar = محمد الفاتح\nQ34503 | P25 mother = Q4436946 (Hüma Hatun) | refs: none\nQ34503 | P22 father = Q131394 (Murad II) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118583166\nQ34503 | P19 place of birth = Q43387 (Edirne) | refs: none\nQ34503 | P20 place of death = Q206116 (Gebze) | refs: none\nQ34503 | P569 date of birth = 1432 | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Mehmet_2. || stated in = Q136450325 (Lex); P8313 = Mehmed_2._Fatih\nQ34503 | P570 date of death = 1481 | instance of = Q26961029 (statement with Gregorian date earlier than 1584) | refs: stated in = Q29861311 (SNAC); P3430 = w6000kq8; P1810 = Mehmed the Conqueror || stated in = Q63056 (Find a Grave); P535 = 16625827; P1810 = Fatih Sultan Mehmet || stated in = Q237227 (Brockhaus Enzyklopädie); P5019 = mehmed-mehmed-ii-fatih; P1810 = Mehmed (Mehmed II. Fatih) || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Mehmet_2. || stated in = Q136450325 (Lex); P8313 = Mehmed_2._Fatih\nQ34503 | P53 family = Q193383 (Ottoman dynasty) | refs: reference URL = https://ttk.gov.tr/osmanli-padisahlari/\nQ34503 | P31 instance of = Q5 (human) | refs: reference URL = https://islamansiklopedisi.org.tr/mehmed-ii\nQ34503 | P39 position held = Q15315411 (sultan of the Ottoman Empire) | start time = 1451 | replaces = Q131394 (Murad II) | end time = 1481 | replaced by = Q165983 (Bayezid II) | refs: none\nQ34503 | P39 position held = Q15315411 (sultan of the Ottoman Empire) | start time = 1444 | replaces = Q131394 (Murad II) | end time = 1446 | replaced by = Q131394 (Murad II) | refs: reference URL = https://ttk.gov.tr/osmanli-padisahlari/\nQ34503 | P140 religion or worldview = Q432 (Islam) | refs: reference URL = https://islamansiklopedisi.org.tr/mehmed-ii\nQ34503 | P106 occupation = Q116 (monarch) | refs: none\nQ34503 | P106 occupation = Q49757 (poet) | refs: P3452 = Q5625263 (Category:Turkish poets)\nQ34503 | P106 occupation = Q43292 (sultan) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118583166\nQ34503 | P1559 name in native language = فاتح سُلطان محمد [ota] | refs: none\nQ34503 | P18 image = Portrait of Mehmet II (cropped). Human Physiognomy Concerning the Personal Dispositions of the Ottomans, 1579 (TSMK H.1563).jpg | refs: none\nQ34503 | P18 image = Bellini, Gentile - Sultan Mehmet II.jpg | refs: none\nQ34503 | P18 image = Mehmed II. Semailname (Millet Library, Ali Emîrî Collection, History, MS no. 1216).jpg | refs: none\nQ34503 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q54919 (Virtual International Authority File); P214 = 86538783 || reference URL = https://islamansiklopedisi.org.tr/mehmed-ii\nQ34503 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ34503 | P1343 described by source = Q123466171 (Tārīkh al-dawlah al-ʻalīyah al-ʻUthmānīyah (Muḥammad Afandī, 1893)) | page(s) = 34-46 | refs: none",
+  "lines": [
+   "Q34503 | label en = Mehmed II | label ar = محمد الفاتح",
+   "Q34503 | P570 date of death = 1481 | instance of = Q26961029 (statement with Gregorian date earlier than 1584) | refs: stated in = Q29861311 (SNAC); P3430 = w6000kq8; P1810 = Mehmed the Conqueror || stated in = Q63056 (Find a Grave); P535 = 16625827; P1810 = Fatih Sultan Mehmet || stated in = Q237227 (Brockhaus Enzyklopädie); P5019 = mehmed-mehmed-ii-fatih; P1810 = Mehmed (Mehmed II. Fatih) || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Mehmet_2. || stated in = Q136450325 (Lex); P8313 = Mehmed_2._Fatih"
+  ],
+  "referenced": true
+ },
+ "suleiman": {
+  "id": "suleiman",
+  "dropped": null,
+  "qid": "Q8474",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8474.json",
+  "label": "Suleiman the Magnificent",
+  "text": "Q8474 | label en = Suleiman the Magnificent | label ar = سليمان القانوني\nQ8474 | P25 mother = Q2425979 (Hafsa Sultan) | refs: none\nQ8474 | P39 position held = Q15315411 (sultan of the Ottoman Empire) | start time = 1520 | replaces = Q494660 (Selim I) | end time = 1566 | replaced by = Q161872 (Selim II) | refs: reference URL = https://ttk.gov.tr/osmanli-padisahlari/\nQ8474 | P39 position held = Q65997 (caliph) | start time = 1520 | end time = 1566 | replaces = Q494660 (Selim I) | replaced by = Q161872 (Selim II) | refs: none\nQ8474 | P19 place of birth = Q45301 (Trabzon) | country = Q12560 (Ottoman Empire) | located in the administrative territorial entity = Q3854038 (Trebizond eyalet) | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Suleyman_1._-_den_store\nQ8474 | P20 place of death = Q373542 (Szigetvár) | country = Q253094 (Kingdom of Hungary) | refs: P245 = 500126202; stated in = Q2494649 (Union List of Artist Names); publication date = 2017 || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Suleyman_1._-_den_store\nQ8474 | P569 date of birth = 1494 | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Suleyman_1._-_den_store\nQ8474 | P570 date of death = 1566 | refs: stated in = Q63056 (Find a Grave)\nQ8474 | P53 family = Q193383 (Ottoman dynasty) | refs: reference URL = https://ttk.gov.tr/osmanli-padisahlari/\nQ8474 | P22 father = Q494660 (Selim I) | refs: P227 = 118619993; stated in = Q23833686 (Catalog of the German National Library)\nQ8474 | P31 instance of = Q5 (human) | refs: P227 = 118619993; stated in = Q23833686 (Catalog of the German National Library) || reference URL = https://islamansiklopedisi.org.tr/suleyman-i\nQ8474 | P18 image = EmperorSuleiman.jpg | refs: none\nQ8474 | P18 image = Suleyman (enthroned, receiving Barbarossa in 1533). Süleymanname (1558).jpg | refs: none\nQ8474 | P18 image = Suleiman I. Semailname (Millet Library, Ali Emîrî Collection, History, MS no. 1216).jpg | refs: none\nQ8474 | P106 occupation = Q1097498 (ruler) | refs: none\nQ8474 | P106 occupation = Q4175034 (legislator) | refs: none\nQ8474 | P106 occupation = Q1402561 (military leader) | refs: stated in = Q13550863 (Czech National Authority Database); P691 = jn20011018975 || stated in = Q18029622 (Vienna History Wiki); P7842 = 21702\nQ8474 | P106 occupation = Q82955 (politician) | refs: stated in = Q13550863 (Czech National Authority Database); P691 = jn20011018975\nQ8474 | P106 occupation = Q43292 (sultan) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118619993\nQ8474 | P140 religion or worldview = Q432 (Islam) | refs: reference URL = https://islamansiklopedisi.org.tr/suleyman-i\nQ8474 | P1559 name in native language = قانونى سُلطان سليمان [ota] | refs: none\nQ8474 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118619993 || reference URL = https://islamansiklopedisi.org.tr/suleyman-i\nQ8474 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ8474 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ8474 | P1343 described by source = Q19219752 (Meyers Konversations-Lexikon, 4th edition (1885–1890)) | refs: none\nQ8474 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ8474 | P1343 described by source = Q123466171 (Tārīkh al-dawlah al-ʻalīyah al-ʻUthmānīyah (Muḥammad Afandī, 1893)) | page(s) = 59-100 | refs: none",
+  "lines": [
+   "Q8474 | label en = Suleiman the Magnificent | label ar = سليمان القانوني",
+   "Q8474 | P570 date of death = 1566 | refs: stated in = Q63056 (Find a Grave)"
+  ],
+  "referenced": true
+ },
+ "timur": {
+  "id": "timur",
+  "dropped": null,
+  "qid": "Q8462",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8462.json",
+  "label": "Timur",
+  "text": "Q8462 | label en = Timur | label ar = تيمورلنك\nQ8462 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q13407958 (China Biographical Database)\nQ8462 | P20 place of death = Q956911 (Otrar) | country = Q484195 (Timurid Empire) | refs: none\nQ8462 | P569 date of birth = 1336 | refs: stated in = Q36578 (Integrated Authority File); P227 = 118622803 || stated in = Q29861311 (SNAC); P3430 = w6418r4b; P1810 = Timur || stated in = Q63056 (Find a Grave); P535 = 4440; P1810 = Tamerlane\nQ8462 | P569 date of birth = 1336 | refs: stated in = Q19938912 (BnF authorities); P268 = 11939835h || stated in = Q36578 (Integrated Authority File); P227 = 118622803 || stated in = Q136450325 (Lex); P8313 = Timur_Lenk\nQ8462 | P570 date of death = 1405 | refs: stated in = Q29861311 (SNAC); P3430 = w6418r4b; P1810 = Timur\nQ8462 | P570 date of death = 1405 | refs: stated in = Q19938912 (BnF authorities); P268 = 11939835h || stated in = Q36578 (Integrated Authority File); P227 = 118622803 || stated in = Q136450325 (Lex); P8313 = Timur_Lenk\nQ8462 | P31 instance of = Q5 (human) | refs: stated in = Q1798125 (LIBRIS); P5587 = xv8bf2kg2m0d860; publication date = 2012\nQ8462 | P53 family = Q20737645 (Timurid dynasty) | refs: none\nQ8462 | P19 place of birth = Q569766 (Shahrisabz) | country = Q487829 (Chagatai Khanate) | sourcing circumstances = Q21818619 (near) | refs: none\nQ8462 | P22 father = Q3515578 (Amir Taraghai) | refs: none\nQ8462 | P140 religion or worldview = Q483654 (Sunni Islam) | refs: none\nQ8462 | P106 occupation = Q1250916 (warrior) | refs: none\nQ8462 | P106 occupation = Q3683504 (Conqueror) | refs: stated in = Q36578 (Integrated Authority File); P227 = 118622803\nQ8462 | P2348 time period = Q484195 (Timurid Empire) | refs: none\nQ8462 | P39 position held = Q166382 (Amir) | start time = 1370 | end time = 1405 | replaced by = Q1367188 (Khalil Sultan) | refs: none\nQ8462 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ8462 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ8462 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ8462 | P1343 described by source = Q1053256 (New History of Yuan) | refs: none\nQ8462 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ8462 | P1343 described by source = Q16082057 (The New Student's Reference Work) | refs: none\nQ8462 | P1343 described by source = Q137188516 (Meyer’s Universum, Siebzehnter Band) | publication date = 1856 | refs: none\nQ8462 | P1366 replaced by = Q1367188 (Khalil Sultan) | refs: none\nQ8462 | P25 mother = Q108091442 (Tekina Khatun) | refs: none\nQ8462 | P1344 participant in = Q118957290 (Timur's Counter Siege) | refs: none\nQ8462 | P18 image = Timur seated (earliest known portrait), Timurid genealogy, 1405-1409, Samarkand (TSMK, H2152).jpg | refs: none",
+  "lines": [
+   "Q8462 | label en = Timur | label ar = تيمورلنك",
+   "Q8462 | P570 date of death = 1405 | refs: stated in = Q29861311 (SNAC); P3430 = w6418r4b; P1810 = Timur",
+   "Q8462 | P570 date of death = 1405 | refs: stated in = Q19938912 (BnF authorities); P268 = 11939835h || stated in = Q36578 (Integrated Authority File); P227 = 118622803 || stated in = Q136450325 (Lex); P8313 = Timur_Lenk"
+  ],
+  "referenced": true
+ },
+ "genghis": {
+  "id": "genghis",
+  "dropped": null,
+  "qid": "Q720",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q720.json",
+  "label": "Genghis Khan",
+  "text": "Q720 | label en = Genghis Khan | label ar = جنكيز خان\nQ720 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q13407958 (China Biographical Database)\nQ720 | P22 father = Q573157 (Yesugei) | refs: none\nQ720 | P25 mother = Q378676 (Hoelun) | refs: stated in = Q13407958 (China Biographical Database)\nQ720 | P53 family = Q1059073 (Borjigin) | refs: none\nQ720 | P27 country of citizenship = Q12557 (Mongol Empire) | refs: none\nQ720 | P31 instance of = Q5 (human) | refs: none\nQ720 | P570 date of death = 1227 | sourcing circumstances = Q13649246 (uncertainty) | refs: stated in = Q1768199 (Great Russian Encyclopedia); reference URL = https://bigenc.ru/world_history/text/4686716#; P958 = Чингисхан; P478 = 34; page(s) = 592; P2093 = Кораев Т. К. || stated in = Q19909792 (Chuvash encyclopedia) || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Djengis_khan\nQ720 | P18 image = YuanEmperorAlbumGenghisPortrait.jpg | refs: none\nQ720 | P569 date of birth = 1162 | refs: none\nQ720 | P106 occupation = Q1402561 (military leader) | refs: none\nQ720 | P106 occupation = Q1259323 (traditional leader or chief) | refs: none\nQ720 | P106 occupation = Q116 (monarch) | refs: none\nQ720 | P20 place of death = Q211243 (Yinchuan) | country = Q7427 (Western Xia) | refs: none\nQ720 | P1559 name in native language = ᠴᠢᠩᠭᠢᠰ ᠬᠠᠭᠠᠨ [mis] | language of work or name = Q2582455 (Middle Mongolian) | refs: none\nQ720 | P1559 name in native language = ᠴᠢᠩᠭᠢᠰ ᠬᠠᠭᠠᠨ [mis] | language of work or name = Q3320659 (Southern Mongolian) | refs: none\nQ720 | P1559 name in native language = Чингис хаан [mis] | language of work or name = Q6399808 (Khalkha Mongolian) | refs: none\nQ720 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ720 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ720 | P1343 described by source = Q54149726 (Hitler and Genghis Khan) | refs: none\nQ720 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ720 | P1343 described by source = Q1345223 (History of Yuan) | refs: none\nQ720 | P1343 described by source = Q1053256 (New History of Yuan) | refs: none\nQ720 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ720 | P39 position held = Q60484572 (Khagan of the Mongol Empire) | replaced by = Q7517 (Tolui), Q7519 (Ögedei Khan) | start time = 1206 | end time = 1227 | replaces = no value | refs: none\nQ720 | P19 place of birth = Q2068087 (Delüün Boldog) | country = Q3875016 (Khamag Mongol) | refs: none\nQ720 | P140 religion or worldview = Q837605 (Tengrism) | refs: none",
+  "lines": [
+   "Q720 | label en = Genghis Khan | label ar = جنكيز خان",
+   "Q720 | P570 date of death = 1227 | sourcing circumstances = Q13649246 (uncertainty) | refs: stated in = Q1768199 (Great Russian Encyclopedia); reference URL = https://bigenc.ru/world_history/text/4686716#; P958 = Чингисхан; P478 = 34; page(s) = 592; P2093 = Кораев Т. К. || stated in = Q19909792 (Chuvash encyclopedia) || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Djengis_khan"
+  ],
+  "referenced": true
+ },
+ "charlemagne": {
+  "id": "charlemagne",
+  "dropped": null,
+  "qid": "Q3044",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3044.json",
+  "label": null,
+  "text": "Q3044 | label en = ? | label ar = شارلمان\nQ3044 | P18 image = Charlemagne denier Mayence 812 814.jpg | refs: none\nQ3044 | P18 image = Charlemagne et Louis le Pieux.jpg | refs: none\nQ3044 | P18 image = Karl der Grosse - Pippin von Italien.jpg | refs: none\nQ3044 | P18 image = Dürer karl der grosse.jpg | refs: none\nQ3044 | P18 image = Charlemagne Agostino Cornacchini Vatican 2.jpg | refs: none\nQ3044 | P106 occupation = Q116 (monarch) | refs: page(s) = 191-197; stated in = Q13422577 (La Préhistoire des Capétiens)\nQ3044 | P106 occupation = Q2304859 (sovereign) | refs: stated in = Q77541206 (BeWeB); P7796 = 2661\nQ3044 | P569 date of birth = 748 | refs: stated in = Q19509996 (Karl der Große (1st edition)); page(s) = 41 || stated in = Q13422577 (La Préhistoire des Capétiens); page(s) = 191\nQ3044 | P569 date of birth = 742 | refs: stated in = Q24436704 (?); P1683 = род. в 742 г. (или 747) [ru]\nQ3044 | P569 date of birth = 747 | refs: stated in = Q24436704 (?); P1683 = род. в 742 г. (или 747) [ru]\nQ3044 | P569 date of birth = 742 | sourcing circumstances = Q26877143 (unspecified calendar, assumed Julian), Q18122778 (presumably) | refs: stated in = Q27670033 (CE / Charlemagne); P1683 = born 2 April, 742 [en] || stated in = Q27670032 (EB-11 / Charlemagne); P1683 = The place of his birth is unknown and its date uncertain, although some authorities give it as the 2nd of April 742 [en] || stated in = Q18029622 (Vienna History Wiki); P7842 = 25821 || stated in = Q1868372 (Biografisch Portaal); P651 = 87063263\nQ3044 | P569 date of birth = 742 | refs: stated in = Q77541206 (BeWeB); P7796 = 2661\nQ3044 | P569 date of birth = 747 | refs: stated in = Q59035927 (Historisches Lexikon des Fürstentums Liechtenstein); P13079 = Karl_der_Grosse\nQ3044 | P570 date of death = 814 | sourcing circumstances = Q26877143 (unspecified calendar, assumed Julian) | refs: stated in = Q24436704 (?); P1683 = Вскоре после этого К. заболел лихорадкой и умер 28 января 814 г. [ru] || stated in = Q27670032 (EB-11 / Charlemagne); P1683 = Early in 814 he was attacked by a fever which he sought to subdue by fasting; but pleurisy supervened, and after partaking of the communion, he died on the 28th of January 814, and on the same day his body was buried in the church of St Mary at Aix. [ru] || stated in = Q538574 (Vita Karoli Magni); P792 = Coronation of Louis – Charlemagne's Death || stated in = Q27670033 (CE / Charlemagne); P1683 = died at Aachen, 28 January, 814. [en] || stated in = Q27583331 (Karl I. der Große (ADB)); P1683 = † am 28. Januar 814. [de] || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Karl_1._den_store || stated in = Q18029622 (Vienna History Wiki); P7842 = 25821 || stated in = Q1202222 (Deutsche Biographie); P7902 = 118560034 || stated in = Q136450325 (Lex); P8313 = Karl_den_Store\nQ3044 | P22 father = Q81212 (Pepin the Short) | refs: stated in = Q19509996 (Karl der Große (1st edition)); page(s) = 38 || stated in = Q24436704 (?) || stated in = Q1202222 (Deutsche Biographie); P7902 = 118560034\nQ3044 | P25 mother = Q266751 (Bertrada of Laon) | refs: stated in = Q19509996 (Karl der Große (1st edition)); page(s) = 38\nQ3044 | P20 place of death = Q1017 (Aachen) | country = Q146246 (Francia) | refs: stated in = Q36578 (Integrated Authority File) || stated in = Q19509996 (Karl der Große (1st edition)); page(s) = 117 || stated in = Q17378135 (Great Soviet Encyclopedia (1969–1978)); P1476 = Карл Великий [ru] || stated in = Q105870427 (Jasmin: Barber, Poet, Philanthropist); P2034 = 838 || reference URL = http://www.funtrivia.com/en/subtopics/Does-It-Really-Look-Like-That-69435.html || stated in = Q27670033 (CE / Charlemagne); P1683 = died at Aachen, 28 January, 814. [en] || stated in = Q13550863 (Czech National Authority Database); P691 = jo20000082682 || stated in = Q1202222 (Deutsche Biographie); P7902 = 118560034\nQ3044 | P53 family = Q133602 (Carolingian dynasty) | refs: stated in = Q19509996 (Karl der Große (1st edition)); page(s) = 32\nQ3044 | P31 instance of = Q5 (human) | refs: page(s) = 191-197; stated in = Q13422577 (La Préhistoire des Capétiens) || stated in = Q77541206 (BeWeB); P7796 = 2661\nQ3044 | P27 country of citizenship = Q146246 (Francia) | refs: none\nQ3044 | P1343 described by source = Q302556 (The Catholic Encyclopedia) | refs: none\nQ3044 | P1343 described by source = Q1573212 (Hamburg Biographies) | refs: none\nQ3044 | P1343 described by source = Q17378135 (Great Soviet Encyclopedia (1969–1978)) | refs: none\nQ3044 | P1343 described by source = Q4114391 (Sytin Military Encyclopedia) | refs: none\nQ3044 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ3044 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ3044 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ3044 | P1343 described by source = Q907660 (Canon of Dutch History) | refs: reference URL = http://www.entoen.nu/kareldegrote\nQ3044 | P1343 described by source = Q51955019 (BEIC Digital Library) | refs: P958 = Carolus (1. ; imperatore del Sacro romano impero) 742-814; reference URL = http://digitale.beic.it/primo_library/libweb/action/search.do?fn=search&vid=BEIC&vl%28freeText0%29=Carolus\nQ3044 | P1343 described by source = Q590208 (Allgemeine Deutsche Biographie) | refs: none\nQ3044 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ3044 | P1343 described by source = Q19538713 (Vlastenský slovník historický) | refs: none\nQ3044 | P1343 described by source = Q4173137 (Jewish Encyclopedia of Brockhaus and Efron) | refs: none\nQ3044 | P1343 described by source = Q111845748 (Canon of Flanders) | refs: none\nQ3044 | P1343 described by source = Q4532138 (Granat Encyclopedic Dictionary) | refs: none\nQ3044 | P1343 described by source = Q1029706 (New International Encyclopedia) | refs: none\nQ3044 | P1343 described by source = Q222784 (Neue Deutsche Biographie) | page(s) = 157–174 | refs: stated in = Q1202222 (Deutsche Biographie); P7902 = 118560034\nQ3044 | P2348 time period = Q12554 (Middle Ages) | refs: none\nQ3044 | P2348 time period = Q202763 (Early Middle Ages) | refs: none\nQ3044 | P19 place of birth = Q146246 (Francia) | refs: none\nQ3044 | P19 place of birth = Q3992 (Liège) | country = Q146246 (Francia) | sourcing circumstances = Q21818619 (near) | refs: none\nQ3044 | P19 place of birth = Q1017 (Aachen) | country = Q146246 (Francia) | refs: none\nQ3044 | P39 position held = Q23011565 (Duke of Bavaria) | refs: none\nQ3044 | P39 position held = Q22923081 (king of Franks) | start time = 768 | end time = 814 | replaces = Q81212 (Pepin the Short), Q191003 (Carloman I) | replaced by = Q43974 (Louis the Pious) | refs: none\nQ3044 | P39 position held = Q22997793 (King of Lombards) | end time = 814 | replaces = Q297520 (Desiderius) | replaced by = Q333319 (Bernard of Italy) | refs: stated in = Q124397672 (King and Emperor: A New Life of Charlemagne); page(s) = 143-144\nQ3044 | P39 position held = Q181765 (Holy Roman Emperor) | start time = 800 | end time = 814 | replaces = no value | replaced by = Q43974 (Louis the Pious) | refs: none\nQ3044 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q77541206 (BeWeB); P7796 = 2661 || stated in = Q36578 (Integrated Authority File); P227 = 118560034\nQ3044 | P140 religion or worldview = Q9592 (Catholic Church) | refs: stated in = Q1202222 (Deutsche Biographie); P7902 = 118560034\nQ3044 | P140 religion or worldview = Q5043 (Christianity) | refs: none\nQ3044 | P1559 name in native language = Karolus Magnus [mul] | refs: none",
+  "lines": [
+   "Q3044 | label en = ? | label ar = شارلمان",
+   "Q3044 | P570 date of death = 814 | sourcing circumstances = Q26877143 (unspecified calendar, assumed Julian) | refs: stated in = Q24436704 (?); P1683 = Вскоре после этого К. заболел лихорадкой и умер 28 января 814 г. [ru] || stated in = Q27670032 (EB-11 / Charlemagne); P1683 = Early in 814 he was attacked by a fever which he sought to subdue by fasting; but pleurisy supervened, and after partaking of the communion, he died on the 28th of January 814, and on the same day his body was buried in the church of St Mary at Aix. [ru] || stated in = Q538574 (Vita Karoli Magni); P792 = Coronation of Louis – Charlemagne's Death || stated in = Q27670033 (CE / Charlemagne); P1683 = died at Aachen, 28 January, 814. [en] || stated in = Q27583331 (Karl I. der Große (ADB)); P1683 = † am 28. Januar 814. [de] || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Karl_1._den_store || stated in = Q18029622 (Vienna History Wiki); P7842 = 25821 || stated in = Q1202222 (Deutsche Biographie); P7902 = 118560034 || stated in = Q136450325 (Lex); P8313 = Karl_den_Store"
+  ],
+  "referenced": true
+ },
+ "hulagu": {
+  "id": "hulagu",
+  "dropped": null,
+  "qid": "Q177320",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q177320.json",
+  "label": "Hulegu Khan",
+  "text": "Q177320 | label en = Hulegu Khan | label ar = هولاكو خان\nQ177320 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q13407958 (China Biographical Database)\nQ177320 | P22 father = Q7517 (Tolui) | refs: stated in = Q13407958 (China Biographical Database)\nQ177320 | P25 mother = Q271016 (Sorghaghtani Beki) | refs: none\nQ177320 | P20 place of death = Q605021 (Maragheh) | refs: none\nQ177320 | P27 country of citizenship = Q12557 (Mongol Empire) | refs: none\nQ177320 | P27 country of citizenship = Q178084 (Ilkhanate) | refs: none\nQ177320 | P31 instance of = Q5 (human) | refs: none\nQ177320 | P570 date of death = 1265 | refs: none\nQ177320 | P106 occupation = Q181888 (khan) | refs: none\nQ177320 | P106 occupation = Q1097498 (ruler) | refs: none\nQ177320 | P106 occupation = Q1402561 (military leader) | refs: none\nQ177320 | P1343 described by source = Q17378135 (Great Soviet Encyclopedia (1969–1978)) | refs: none\nQ177320 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ177320 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ177320 | P1343 described by source = Q1053256 (New History of Yuan) | refs: none\nQ177320 | P39 position held = Q181888 (khan) | start time = 1256 | end time = 1265 | country = Q178084 (Ilkhanate) | replaced by = Q223239 (Abaqa Khan) | refs: none\nQ177320 | P53 family = Q12839171 (Ilkhanids) | refs: none\nQ177320 | P53 family = Q1059073 (Borjigin) | refs: none\nQ177320 | P140 religion or worldview = Q748 (Buddhism) | refs: none\nQ177320 | P569 date of birth = 1217 | refs: none\nQ177320 | P1559 name in native language = ᠬᠦᠯᠡᠭᠦ Хүлэгү [mn] | refs: none\nQ177320 | P1559 name in native language = هولاكو [fa] | refs: none\nQ177320 | P18 image = Ğāmi‛ al-tavārīḫ. Rašīd al-Dīn Fazl-ullāh Hamadānī - btv1b8427170s (360 of 597) - Hulegu Khan detail.jpg | refs: none",
+  "lines": [
+   "Q177320 | label en = Hulegu Khan | label ar = هولاكو خان",
+   "Q177320 | P570 date of death = 1265 | refs: none"
+  ],
+  "referenced": false
+ },
+ "baybars": {
+  "id": "baybars",
+  "dropped": null,
+  "qid": "Q192960",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q192960.json",
+  "label": "Baibars",
+  "text": "Q192960 | label en = Baibars | label ar = الظاهر بيبرس\nQ192960 | P39 position held = Q4115925 (Sultan of Egypt) | start time = 1260 | replaces = Q336471 (Qutuz) | end time = 1277 | replaced by = Q349370 (Al-Said Barakah) | refs: none\nQ192960 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q46002746 (Dictionary of African Biography)\nQ192960 | P19 place of birth = Q24238356 (unknown) | refs: none\nQ192960 | P19 place of birth = Q1122052 (Cumania) | refs: none\nQ192960 | P20 place of death = Q3766 (Damascus) | refs: none\nQ192960 | P31 instance of = Q5 (human) | refs: none\nQ192960 | P570 date of death = 1277 | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Baybars\nQ192960 | P570 date of death = 1277 | sourcing circumstances = Q106419137 (specified date of Islamic calendar) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 79; P478 = 2 || stated in = Q136450325 (Lex); P8313 = al-Malik_al-Zahir_Rukn_al-Din_al-Salihi_Baybars\nQ192960 | P53 family = Q248786 (Bahri dynasty) | refs: none\nQ192960 | P140 religion or worldview = Q432 (Islam) | refs: none\nQ192960 | P140 religion or worldview = Q483654 (Sunni Islam) | refs: none\nQ192960 | P106 occupation = Q1097498 (ruler) | refs: none\nQ192960 | P106 occupation = Q11545923 (military commander) | refs: none\nQ192960 | P106 occupation = Q132050 (governor) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 79; P478 = 2\nQ192960 | P106 occupation = Q3683504 (Conqueror) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 79; P478 = 2\nQ192960 | P106 occupation = Q1402561 (military leader) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 79; P478 = 2\nQ192960 | P18 image = تمثال للسلطان الظاهر بيبرس (cropped).JPG | refs: none\nQ192960 | P1343 described by source = Q46002746 (Dictionary of African Biography) | refs: none\nQ192960 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ192960 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ192960 | P1343 described by source = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)) | page(s) = 79 | refs: none\nQ192960 | P1559 name in native language = الظاهر بيبرس [ar] | refs: none\nQ192960 | P1559 name in native language = بيبرس العلائي البندقداري الصالحي [ar] | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 79; P478 = 2\nQ192960 | P569 date of birth = 1223 | refs: none\nQ192960 | P569 date of birth = 1228 | sourcing circumstances = Q106419137 (specified date of Islamic calendar) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 79; P478 = 2\nQ192960 | P27 country of citizenship = Q11696332 (Medieval Egypt) | refs: none",
+  "lines": [
+   "Q192960 | label en = Baibars | label ar = الظاهر بيبرس",
+   "Q192960 | P570 date of death = 1277 | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Baybars",
+   "Q192960 | P570 date of death = 1277 | sourcing circumstances = Q106419137 (specified date of Islamic calendar) | refs: stated in = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)); page(s) = 79; P478 = 2 || stated in = Q136450325 (Lex); P8313 = al-Malik_al-Zahir_Rukn_al-Din_al-Salihi_Baybars"
+  ],
+  "referenced": true
+ },
+ "akbar": {
+  "id": "akbar",
+  "dropped": null,
+  "qid": "Q8597",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q8597.json",
+  "label": "Akbar",
+  "text": "Q8597 | label en = Akbar | label ar = جلال الدين أكبر\nQ8597 | P25 mother = Q3299940 (Hamida Banu Begum) | refs: none\nQ8597 | P22 father = Q486188 (Humayun) | refs: none\nQ8597 | P21 sex or gender = Q6581097 (male) | refs: none\nQ8597 | P19 place of birth = Q7881165 (Umarkot Fort) | country = Q33296 (Mughal Empire) | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Akbar\nQ8597 | P569 date of birth = 1542 | refs: stated in = Q36578 (Integrated Authority File); P227 = 118644181 || stated in = Q237227 (Brockhaus Enzyklopädie); reference URL = https://brockhaus.de/ecs/julex/article/akbar; P1810 = Akbar || stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Akbar || stated in = Q136450325 (Lex); P8313 = Akbar\nQ8597 | P570 date of death = 1605 | refs: reference URL = https://archive.org/details/tar.mghoul.al.qbila/page/n261; P1476 = تاريخ مغول القبيلة الذهبيَّة والهند [ar]; author = Q12240585 (Muḥammad Suhail Ṭaqqūš); page(s) = 261; P212 = 978-9953-18-436-4\nQ8597 | P570 date of death = 1605 | refs: none\nQ8597 | P31 instance of = Q5 (human) | refs: none\nQ8597 | P39 position held = Q15390704 (Mughal emperor) | start time = 1556 | end time = 1605 | replaces = Q486188 (Humayun) | replaced by = Q83653 (Jahangir I) | refs: none\nQ8597 | P140 religion or worldview = Q432 (Islam) | start time = 1542 | end time = 1579 | refs: none\nQ8597 | P140 religion or worldview = Q2347558 (Din-e Ilahi) | start time = 1579 | end time = 1605 | refs: none\nQ8597 | P1343 described by source = Q4114391 (Sytin Military Encyclopedia) | refs: none\nQ8597 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ8597 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ8597 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ8597 | P1343 described by source = Q2041543 (Otto's encyclopedia) | refs: P3452 = Q23851421 (?)\nQ8597 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ8597 | P1343 described by source = Q19085957 (The Encyclopedia Americana) | refs: none\nQ8597 | P1343 described by source = Q16082057 (The New Student's Reference Work) | refs: none\nQ8597 | P1343 described by source = Q115914408 (al-Iʻlām bi-man fī Tārīkh al-Hind min al-Aʻlām al-musammá bi- (Nuzhat al-khawāṭir wa-bahjat al-masāmiʻ wa-al-nawāẓir) (Dār Ibn Ḥazm, 1420h)) | page(s) = 496-499 | refs: none\nQ8597 | P1343 described by source = Q137188516 (Meyer’s Universum, Siebzehnter Band) | publication date = 1856 | refs: none\nQ8597 | P1559 name in native language = جلال‌الدین مُحمَّد اکبر [fa] | refs: none\nQ8597 | P106 occupation = Q116 (monarch) | refs: none\nQ8597 | P53 family = Q15242416 (Mughal dynasty) | refs: none\nQ8597 | P18 image = Contemporary seated portrait of Akbar, 1605.jpg | refs: none\nQ8597 | P18 image = Study of Akbar's head.jpg | refs: none\nQ8597 | P18 image = Emperor Akbar and Empress Mariam-uz-Zamani.png | refs: none\nQ8597 | P18 image = AkbarMariamuzZamani.jpg | refs: none\nQ8597 | P20 place of death = Q179046 (Fatehpur Sikri) | country = Q33296 (Mughal Empire) | located in the administrative territorial entity = Q85845325 (Agra Subah) | refs: none\nQ8597 | P20 place of death = Q42941 (Agra) | refs: stated in = Q746368 (Great Norwegian Encyclopedia); P4342 = Akbar",
+  "lines": [
+   "Q8597 | label en = Akbar | label ar = جلال الدين أكبر",
+   "Q8597 | P570 date of death = 1605 | refs: reference URL = https://archive.org/details/tar.mghoul.al.qbila/page/n261; P1476 = تاريخ مغول القبيلة الذهبيَّة والهند [ar]; author = Q12240585 (Muḥammad Suhail Ṭaqqūš); page(s) = 261; P212 = 978-9953-18-436-4",
+   "Q8597 | P570 date of death = 1605 | refs: none"
+  ],
+  "referenced": true
+ },
+ "talas": {
+  "id": "talas",
+  "dropped": null,
+  "qid": "Q492415",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q492415.json",
+  "label": "Battle of Talas",
+  "text": "Q492415 | label en = Battle of Talas | label ar = معركة نهر طلاس\nQ492415 | P625 coordinate location = 42.5250, 72.2333 | refs: none\nQ492415 | P31 instance of = Q178561 (battle) | refs: none\nQ492415 | P580 start time = 751 | refs: none\nQ492415 | P582 end time = 751 | refs: none\nQ492415 | P276 location = Q745859 (Talas River) | refs: none\nQ492415 | P276 location = Q486545 (Taraz) | refs: none\nQ492415 | P276 location = Q643955 (Talas) | refs: none\nQ492415 | P361 part of = Q4817850 (Muslim conquest of Transoxiana) | refs: none\nQ492415 | P17 country = Q232 (Kazakhstan) | refs: none\nQ492415 | P17 country = Q813 (Kyrgyzstan) | refs: none\nQ492415 | P710 participant = Q12536 (Abbasid Caliphate) | refs: none\nQ492415 | P710 participant = Q2431480 (Tibetan Empire) | refs: none\nQ492415 | P710 participant = Q9683 (Tang dynasty) | refs: none",
+  "lines": [
+   "Q492415 | label en = Battle of Talas | label ar = معركة نهر طلاس",
+   "Q492415 | P580 start time = 751 | refs: none"
+  ],
+  "referenced": false
+ },
+ "zab": {
+  "id": "zab",
+  "dropped": null,
+  "qid": "Q289492",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q289492.json",
+  "label": "Battle of the Zab",
+  "text": "Q289492 | label en = Battle of the Zab | label ar = معركة الزاب\nQ289492 | P31 instance of = Q178561 (battle) | refs: none\nQ289492 | P276 location = Q756018 (Great Zab) | sourcing circumstances = Q21818619 (near) | refs: none\nQ289492 | P585 point in time = 750 | refs: none\nQ289492 | P18 image = Battle of Al-Zāb.jpg | refs: none\nQ289492 | P361 part of = Q5933860 (Abbasid Revolution) | refs: none\nQ289492 | P710 participant = Q8575586 (Umayyad Caliphate) | refs: none\nQ289492 | P710 participant = Q12536 (Abbasid Caliphate) | refs: none\nQ289492 | P625 coordinate location = 35.9911, 43.3436 | refs: none",
+  "lines": [
+   "Q289492 | label en = Battle of the Zab | label ar = معركة الزاب",
+   "Q289492 | P585 point in time = 750 | refs: none"
+  ],
+  "referenced": false
+ },
+ "hattin": {
+  "id": "hattin",
+  "dropped": null,
+  "qid": "Q233568",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q233568.json",
+  "label": "Battle of Hattin",
+  "text": "Q233568 | label en = Battle of Hattin | label ar = معركة حطين\nQ233568 | P625 coordinate location = 32.7983, 35.4596 | refs: none\nQ233568 | P31 instance of = Q178561 (battle) | refs: none\nQ233568 | P276 location = Q1411801 (Horns of Hattin) | refs: none\nQ233568 | P17 country = Q55502 (Kingdom of Jerusalem) | refs: none\nQ233568 | P361 part of = Q52145976 (Crusader battles between 1149 and 1189) | refs: none\nQ233568 | P18 image = Hattin Estoire d'Eracles.jpg | refs: none\nQ233568 | P580 start time = 1187 | refs: none\nQ233568 | P582 end time = 1187 | refs: none\nQ233568 | P710 participant = Q55502 (Kingdom of Jerusalem) | refs: none\nQ233568 | P710 participant = Q272033 (County of Tripoli) | refs: none\nQ233568 | P710 participant = Q41300 (Knights Templar) | refs: none\nQ233568 | P710 participant = Q187549 (Knights Hospitaller) | refs: none\nQ233568 | P710 participant = Q235030 (Principality of Antioch) | refs: none\nQ233568 | P710 participant = Q63135869 (Ayyubid Sultanate) | refs: none\nQ233568 | P710 participant = Q830796 (Order of Saint Lazarus) | refs: none\nQ233568 | P710 participant = Q2029097 (order of Mountjoy) | refs: none",
+  "lines": [
+   "Q233568 | label en = Battle of Hattin | label ar = معركة حطين",
+   "Q233568 | P580 start time = 1187 | refs: none"
+  ],
+  "referenced": false
+ },
+ "siege-baghdad-1258": {
+  "id": "siege-baghdad-1258",
+  "dropped": null,
+  "qid": "Q369560",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q369560.json",
+  "label": "Siege of Baghdad",
+  "text": "Q369560 | label en = Siege of Baghdad | label ar = سقوط بغداد\nQ369560 | P361 part of = Q113151289 (Mongol invasion of Persia and Mesopotamia) | refs: none\nQ369560 | P582 end time = 1258 | refs: none\nQ369560 | P31 instance of = Q188055 (siege) | refs: none\nQ369560 | P31 instance of = Q178561 (battle) | refs: none\nQ369560 | P31 instance of = Q19841484 (sack) | refs: none\nQ369560 | P276 location = Q1530 (Baghdad) | refs: none\nQ369560 | P17 country = Q12536 (Abbasid Caliphate) | refs: none\nQ369560 | P17 country = Q796 (Iraq) | refs: none\nQ369560 | P580 start time = 1258 | refs: none\nQ369560 | P625 coordinate location = 33.3475, 44.3350 | refs: none\nQ369560 | P18 image = Bagdad1258.jpg | refs: none\nQ369560 | P710 participant = Q178084 (Ilkhanate) | refs: none\nQ369560 | P710 participant = Q154667 (Kingdom of Georgia) | refs: none\nQ369560 | P710 participant = Q335088 (Armenian Kingdom of Cilicia) | refs: none\nQ369560 | P710 participant = Q12536 (Abbasid Caliphate) | refs: none",
+  "lines": [
+   "Q369560 | label en = Siege of Baghdad | label ar = سقوط بغداد",
+   "Q369560 | P580 start time = 1258 | refs: none"
+  ],
+  "referenced": false
+ },
+ "fall-constantinople": {
+  "id": "fall-constantinople",
+  "dropped": null,
+  "qid": "Q160077",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q160077.json",
+  "label": "Fall of Constantinople",
+  "text": "Q160077 | label en = Fall of Constantinople | label ar = فتح القسطنطينية\nQ160077 | P580 start time = 1453 | refs: none\nQ160077 | P31 instance of = Q188055 (siege) | refs: none\nQ160077 | P31 instance of = Q178561 (battle) | refs: none\nQ160077 | P31 instance of = Q1361229 (conquest) | refs: none\nQ160077 | P582 end time = 1453 | refs: none\nQ160077 | P625 coordinate location = 41.0300, 28.9350 | refs: none\nQ160077 | P276 location = Q16869 (Constantinople) | refs: none\nQ160077 | P361 part of = Q630259 (Byzantine–Ottoman wars) | refs: none\nQ160077 | P361 part of = Q698985 (Ottoman Wars in Europe) | refs: none\nQ160077 | P18 image = Le siège de Constantinople (1453) by Jean Le Tavernier after 1455.jpg | refs: none\nQ160077 | P17 country = Q12544 (Byzantine Empire) | refs: none\nQ160077 | P17 country = Q43 (Turkey) | refs: none\nQ160077 | P710 participant = Q12560 (Ottoman Empire) | refs: none\nQ160077 | P710 participant = Q12544 (Byzantine Empire) | refs: none",
+  "lines": [
+   "Q160077 | label en = Fall of Constantinople | label ar = فتح القسطنطينية",
+   "Q160077 | P580 start time = 1453 | refs: none"
+  ],
+  "referenced": false
+ },
+ "yarmouk": {
+  "id": "yarmouk",
+  "dropped": null,
+  "qid": "Q194226",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q194226.json",
+  "label": "Battle of Yarmouk",
+  "text": "Q194226 | label en = Battle of Yarmouk | label ar = معركة اليرموك\nQ194226 | P625 coordinate location = 32.8142, 35.9547 | refs: none\nQ194226 | P31 instance of = Q178561 (battle) | refs: none\nQ194226 | P361 part of = Q248984 (Muslim conquest of the Levant) | refs: none\nQ194226 | P18 image = Mohammad adeel-Day-4 phase-2.PNG | refs: none\nQ194226 | P18 image = Mohammad adeel-day-0.PNG | refs: none\nQ194226 | P18 image = Mohammad adeel-day-2.PNG | refs: none\nQ194226 | P18 image = Mohammad adeel-Day-4.PNG | refs: none\nQ194226 | P18 image = Mohammad adeel-Day-3.PNG | refs: none\nQ194226 | P18 image = Mohammad adeel-Day-2 phase-1.PNG | refs: none\nQ194226 | P18 image = Mohammad adeel-Day-3 phase-2.PNG | refs: none\nQ194226 | P18 image = Mohammad adeel-Day-2 phase-2.PNG | refs: none\nQ194226 | P18 image = Mohammad adeel-day-5.PNG | refs: none\nQ194226 | P18 image = Mohammad adeel-day-6 phase-1.PNG | refs: none\nQ194226 | P18 image = Mohammad adeel-day-6 phase-3.PNG | refs: none\nQ194226 | P18 image = Mohammad adeel-day-1.PNG | refs: none\nQ194226 | P18 image = Mohammad adeel-day-6 phase-4.PNG | refs: none\nQ194226 | P18 image = Mohammad adeel-day-6 phase-5.PNG | refs: none\nQ194226 | P18 image = Batalha de Jarmuque dia 5.png | refs: none\nQ194226 | P18 image = Batalha de Jarmuque dia 6 fase 4.png | refs: none\nQ194226 | P18 image = Batalha de Jarmuque dia 6 fase 1 e 2.png | refs: none\nQ194226 | P18 image = Mohammad adeel-day-6 phase-2.PNG | refs: none\nQ194226 | P18 image = Batalha de Jarmuque dia 6 fase 3.png | refs: none\nQ194226 | P18 image = Batalha de Jarmuque dia 6 fase 5.png | refs: none\nQ194226 | P18 image = 3Day-2-roman attack-mohammad adil rais.JPG | refs: none\nQ194226 | P18 image = Batalha de Jarmuque dia 4 fase 2.png | refs: none\nQ194226 | P18 image = 4Day-2-muslims-counter-attack-phase-1-mohammad adil rais.JPG | refs: none\nQ194226 | P18 image = 5Day-2-muslims-counter-attack-phase-2-mohammad adil rais.JPG | refs: none\nQ194226 | P18 image = 17day-6-slaughter-last-phase-mohammad adil rais.JPG | refs: none\nQ194226 | P18 image = 16day-6-retreat-to-canaon-mohammad adil rais.JPG | refs: none\nQ194226 | P18 image = 12Day-6-muslims-attack-phase-2-mohammad adil rais.JPG | refs: none\nQ194226 | P18 image = 11Day-6-muslims-attack-phase-1-mohammad adil rais.JPG | refs: none\nQ194226 | P18 image = 13Day-6-muslims-attack-phase-3-mohammad adil rais.JPG | refs: none\nQ194226 | P18 image = 14Day-6-muslims-attack-phase-4-mohammad adil rais.JPG | refs: none\nQ194226 | P18 image = 15Day-6-roman-retreat-phase-5-mohammad adil rais.JPG | refs: none\nQ194226 | P18 image = Battle of Yarmouk Nicolle.jpg | refs: none\nQ194226 | P18 image = Battle of Yarmouk Kaegi.jpg | refs: none\nQ194226 | P18 image = Batalha de Jarmuque dia 2.png | refs: none\nQ194226 | P18 image = Batalha de Jarmuque dia 1.png | refs: none\nQ194226 | P18 image = Batalha de Jarmuque dia 2 fase 2.png | refs: none\nQ194226 | P18 image = Batalha de Jarmuque dia 3 fase 1.png | refs: none\nQ194226 | P18 image = Batalha de Jarmuque dia 3 fase 2.png | refs: none\nQ194226 | P18 image = Batalha de Jarmuque dia 0.png | refs: none\nQ194226 | P18 image = Batalha de Jarmuque dia 4 fase 1.png | refs: none\nQ194226 | P580 start time = 636 | refs: none\nQ194226 | P582 end time = 636 | refs: none\nQ194226 | P276 location = Q849470 (Yarmuk) | refs: none\nQ194226 | P1343 described by source = Q4114391 (Sytin Military Encyclopedia) | refs: none\nQ194226 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none",
+  "lines": [
+   "Q194226 | label en = Battle of Yarmouk | label ar = معركة اليرموك",
+   "Q194226 | P580 start time = 636 | refs: none"
+  ],
+  "referenced": false
+ },
+ "qadisiyyah": {
+  "id": "qadisiyyah",
+  "dropped": null,
+  "qid": "Q836844",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q836844.json",
+  "label": "Battle of al-Qadisiyyah",
+  "text": "Q836844 | label en = Battle of al-Qadisiyyah | label ar = معركة القادسية\nQ836844 | P580 start time = 636 | refs: none\nQ836844 | P582 end time = 636 | refs: none\nQ836844 | P625 coordinate location = 31.5833, 44.5000 | refs: none\nQ836844 | P31 instance of = Q178561 (battle) | refs: none\nQ836844 | P361 part of = Q887684 (Muslim conquest of Persia) | refs: none\nQ836844 | P276 location = Q2731997 (Al-Qādisiyyah) | located in the administrative territorial entity = Q3627700 (Asuristan) | refs: none\nQ836844 | P710 participant = Q12490507 (Rashidun Caliphate) | refs: none\nQ836844 | P710 participant = Q83891 (Sasanian Empire) | refs: none\nQ836844 | P17 country = Q83891 (Sasanian Empire) | refs: none\nQ836844 | P17 country = Q796 (Iraq) | refs: none\nQ836844 | P18 image = Depiction of the Battle of al-Qādisiyyah from a manuscript of the Persian epic Shāh-nāmeh. Source- British Library (MS. I.O.Islamic 3265 (1614) f. 602r).jpg | refs: none",
+  "lines": [
+   "Q836844 | label en = Battle of al-Qadisiyyah | label ar = معركة القادسية",
+   "Q836844 | P580 start time = 636 | refs: none"
+  ],
+  "referenced": false
+ },
+ "crecy": {
+  "id": "crecy",
+  "dropped": null,
+  "qid": "Q27759",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27759.json",
+  "label": "Battle of Crécy",
+  "text": "Q27759 | label en = Battle of Crécy | label ar = معركة كريسي\nQ27759 | P625 coordinate location = 50.2564, 1.8878 | refs: none\nQ27759 | P31 instance of = Q178561 (battle) | refs: none\nQ27759 | P361 part of = Q12551 (Hundred Years' War) | refs: none\nQ27759 | P585 point in time = 1346 | refs: none\nQ27759 | P18 image = Battle of crecy froissart.jpg | refs: none\nQ27759 | P276 location = Q61765 (Crécy-en-Ponthieu) | refs: none\nQ27759 | P710 participant = Q179876 (Kingdom of England) | refs: none\nQ27759 | P710 participant = Q70972 (Kingdom of France) | refs: none\nQ27759 | P710 participant = Q42585 (Kingdom of Bohemia) | refs: none\nQ27759 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ27759 | P17 country = Q142 (France) | refs: none",
+  "lines": [
+   "Q27759 | label en = Battle of Crécy | label ar = معركة كريسي",
+   "Q27759 | P585 point in time = 1346 | refs: none"
+  ],
+  "referenced": false
+ },
+ "lepanto": {
+  "id": "lepanto",
+  "dropped": null,
+  "qid": "Q165425",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q165425.json",
+  "label": "Battle of Lepanto",
+  "text": "Q165425 | label en = Battle of Lepanto | label ar = معركة ليبانت\nQ165425 | P625 coordinate location = 38.2000, 21.3000 | refs: none\nQ165425 | P18 image = Battle of Lepanto 1571.jpg | refs: none\nQ165425 | P31 instance of = Q1261499 (naval battle) | refs: none\nQ165425 | P276 location = Q782278 (Nafpaktos) | sourcing circumstances = Q21818619 (near) | refs: none\nQ165425 | P276 location = Q209682 (Gulf of Corinth) | refs: none\nQ165425 | P276 location = Q934883 (Gulf of Patras) | refs: none\nQ165425 | P585 point in time = 1571 | refs: none\nQ165425 | P1343 described by source = Q4114391 (Sytin Military Encyclopedia) | refs: none\nQ165425 | P1343 described by source = Q20078554 (Great Soviet Encyclopedia (1926–1947)) | refs: none\nQ165425 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ165425 | P1343 described by source = Q1029706 (New International Encyclopedia) | refs: none\nQ165425 | P710 participant = Q12560 (Ottoman Empire) | refs: none\nQ165425 | P710 participant = Q698215 (Holy League) | refs: none\nQ165425 | P710 participant = Q766543 (Hispanic Monarchy) | refs: none\nQ165425 | P710 participant = Q170174 (Papal States) | refs: none\nQ165425 | P710 participant = Q4948 (Republic of Venice) | refs: none\nQ165425 | P710 participant = Q174306 (Republic of Genoa) | refs: none\nQ165425 | P710 participant = Q426025 (Duchy of Savoy) | refs: none\nQ165425 | P710 participant = Q154849 (Grand Duchy of Tuscany) | refs: none\nQ165425 | P710 participant = Q187549 (Knights Hospitaller) | refs: none\nQ165425 | P710 participant = Q3045696 (Regency of Algiers) | refs: none\nQ165425 | P710 participant = Q165040 (Duchy of Parma and Piacenza) | refs: none\nQ165425 | P361 part of = Q961430 (Ottoman–Venetian War of 1570–1573) | refs: none\nQ165425 | P361 part of = Q118929718 (Ottoman–Spanish War) | refs: none\nQ165425 | P17 country = Q871792 (Ottoman Greece) | refs: none\nQ165425 | P17 country = Q41 (Greece) | refs: none",
+  "lines": [
+   "Q165425 | label en = Battle of Lepanto | label ar = معركة ليبانت",
+   "Q165425 | P585 point in time = 1571 | refs: none"
+  ],
+  "referenced": false
+ },
+ "fez": {
+  "id": "fez",
+  "dropped": null,
+  "qid": "Q80985",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q80985.json",
+  "label": "Fez",
+  "text": "Q80985 | label en = Fez | label ar = فاس\nQ80985 | P18 image = Medina of Fes, Marocco.jpg | refs: none\nQ80985 | P17 country = Q1028 (Morocco) | refs: none\nQ80985 | P625 coordinate location = 34.0433, -5.0033 | refs: none\nQ80985 | P1343 described by source = Q2657718 (Armenian Soviet Encyclopedia) | refs: none\nQ80985 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ80985 | P1343 described by source = Q4173137 (Jewish Encyclopedia of Brockhaus and Efron) | refs: none\nQ80985 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ80985 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ80985 | P1343 described by source = Q113586774 (Esmeraldo de Situ Orbis) | point in time = 1505 | page(s) = 27 | refs: none\nQ80985 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ80985 | P131 located in the administrative territorial entity = Q1479285 (Fez Prefecture) | refs: none\nQ80985 | P571 inception = 789 | refs: none\nQ80985 | P1705 native label = ‫فـاس‬ [ar] | refs: none\nQ80985 | P1705 native label = Fès [fr] | refs: none\nQ80985 | P112 founded by = Q431575 (Idrisid dynasty) | refs: none\nQ80985 | P1448 official name = فاس [ar] | refs: none\nQ80985 | P31 instance of = Q515 (city) | refs: none\nQ80985 | P31 instance of = Q56061 (administrative territorial entity) | refs: none",
+  "lines": [
+   "Q80985 | label en = Fez | label ar = فاس",
+   "Q80985 | P571 inception = 789 | refs: none"
+  ],
+  "referenced": false
+ },
+ "tabari": {
+  "id": "tabari",
+  "dropped": "no Wikidata item for ['Muhammad ibn Jarir al-Tabari', 'al-Tabari'] has P570 = 923"
+ },
+ "mansur": {
+  "id": "mansur",
+  "dropped": null,
+  "qid": "Q31066",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q31066.json",
+  "label": "Al-Mansur",
+  "text": "Q31066 | label en = Al-Mansur | label ar = أبو جعفر المنصور\nQ31066 | P21 sex or gender = Q6581097 (male) | refs: none\nQ31066 | P53 family = Q4437641 (Abbasids) | refs: none\nQ31066 | P570 date of death = 775 | refs: reference URL = https://www.britannica.com/biography/al-Mansur-Abbasid-caliph\nQ31066 | P570 date of death = 775 | refs: stated in = Q24330356 (?)\nQ31066 | P20 place of death = Q5806 (Mecca) | country = Q12536 (Abbasid Caliphate) | refs: stated in = Q123224476 (تاريخ الأمم والملوك، تاريخ الطبري (بيت الأفكار، 2004)); page(s) = 1588\nQ31066 | P31 instance of = Q5 (human) | refs: none\nQ31066 | P569 date of birth = 714 | instance of = Q26961029 (statement with Gregorian date earlier than 1584) | refs: stated in = Q19938912 (BnF authorities) || stated in = Q1340194 (Encyclopædia Universalis)\nQ31066 | P569 date of birth = 713 | refs: stated in = Q123225171 (al-Kāmil fī al-tārīkh, Ibn al-Athīr (Bayt al-afkār, 2005)); page(s) = 663\nQ31066 | P569 date of birth = 709 | refs: stated in = Q136450325 (Lex); P8313 = Abu_Jafar_al-Mansur\nQ31066 | P19 place of birth = Q16121226 (Humayma) | located in the administrative territorial entity = Q12204636 (جند الشراه) | country = Q8575586 (Umayyad Caliphate) | refs: none\nQ31066 | P1343 described by source = Q19180675 (Small Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ31066 | P1343 described by source = Q602358 (Brockhaus and Efron Encyclopedic Dictionary) | refs: none\nQ31066 | P1343 described by source = Q4532135 (Encyclopedic Lexicon) | refs: none\nQ31066 | P1343 described by source = Q3181656 (The Nuttall Encyclopædia) | refs: none\nQ31066 | P1343 described by source = Q867541 (Encyclopædia Britannica 11th edition) | refs: none\nQ31066 | P1343 described by source = Q19219752 (Meyers Konversations-Lexikon, 4th edition (1885–1890)) | refs: none\nQ31066 | P1343 described by source = Q123625363 (Armenian Soviet Encyclopedia, vol. 7) | page(s) = 240 | refs: none\nQ31066 | P1343 described by source = Q113504685 (al-Aʻlām (Dār al-ʻIlm, 2002)) | page(s) = 117 | refs: none\nQ31066 | P22 father = Q6892574 (Muhammad ibn Ali al-Abbasi) | refs: none\nQ31066 | P39 position held = Q28541943 (Abbasid caliph) | start time = 754 | replaces = Q252087 (As-Saffah) | end time = 775 | replaced by = Q293482 (Al-Mahdi) | refs: none\nQ31066 | P140 religion or worldview = Q432 (Islam) | refs: none\nQ31066 | P106 occupation = Q82955 (politician) | refs: none\nQ31066 | P106 occupation = Q49757 (poet) | refs: none\nQ31066 | P106 occupation = Q65997 (caliph) | refs: stated in = Q36578 (Integrated Authority File); P227 = 11883889X\nQ31066 | P1559 name in native language = أبو جعفر عبد الله بن محمد المنصور [ar] | refs: none\nQ31066 | P25 mother = Q107177896 (Sallamah Umm Abdallah) | refs: none\nQ31066 | P18 image = Abbāsid Caliph al-Manṣūr from the genealogy (silsilanāma), Cream of Histories (Zübdet-üt Tevarih, 1598).jpg | refs: none",
+  "lines": [
+   "Q31066 | label en = Al-Mansur | label ar = أبو جعفر المنصور",
+   "Q31066 | P570 date of death = 775 | refs: reference URL = https://www.britannica.com/biography/al-Mansur-Abbasid-caliph",
+   "Q31066 | P570 date of death = 775 | refs: stated in = Q24330356 (?)"
+  ],
+  "referenced": true
+ },
+ "abd-al-rahman-3": {
+  "id": "abd-al-rahman-3",
+  "dropped": null,
+  "qid": "Q190418",
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q190418.json",
+  "label": "Abd-ar-Rahman III",
+  "text": "Q190418 | label en = Abd-ar-Rahman III | label ar = عبد الرحمن الناصر لدين الله\nQ190418 | P21 sex or gender = Q6581097 (male) | refs: stated in = Q13550863 (Czech National Authority Database); P691 = mzk2016915253\nQ190418 | P20 place of death = Q5818 (Córdoba) | refs: none\nQ190418 | P569 date of birth = 891 | instance of = Q26961029 (statement with Gregorian date earlier than 1584) | refs: none\nQ190418 | P570 date of death = 961 | instance of = Q26961029 (statement with Gregorian date earlier than 1584) | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Abd-al-Rahman-III; P1810 = Abd al-Rahman III || stated in = Q2664168 (Gran Enciclopèdia Catalana); P1296 = 0000140; P1810 = ‘Abd al-Raḥmān III de Còrdova\nQ190418 | P570 date of death = 961 | refs: stated in = Q27668255 (?)\nQ190418 | P19 place of birth = Q5818 (Córdoba) | refs: none\nQ190418 | P31 instance of = Q5 (human) | refs: none\nQ190418 | P39 position held = Q14565744 (emir of Cordoba) | start time = 912 | replaces = Q307680 (Abdullah ibn Muhammad al-Umawi) | end time = 929 | replaced by = no value | refs: none\nQ190418 | P39 position held = Q15057711 (caliph of Córdoba) | start time = 929 | end time = 961 | replaced by = Q284531 (Al-Hakam II) | replaces = no value | refs: none\nQ190418 | P53 family = Q45646 (Umayyad dynasty) | refs: none\nQ190418 | P140 religion or worldview = Q483654 (Sunni Islam) | refs: none\nQ190418 | P140 religion or worldview = Q432 (Islam) | refs: none\nQ190418 | P1343 described by source = Q4114391 (Sytin Military Encyclopedia) | refs: none\nQ190418 | P1343 described by source = Q4532135 (Encyclopedic Lexicon) | refs: none\nQ190418 | P1343 described by source = Q4532138 (Granat Encyclopedic Dictionary) | refs: none\nQ190418 | P1343 described by source = Q19047539 (Collier's New Encyclopedia, 1921) | refs: none\nQ190418 | P1343 described by source = Q136163000 (Usaybia.net (Communities of Knowledge: Interreligious Networks of Scholars in Ibn Abi Usaybiʿa’s History of the Physicians)) | refs: none\nQ190418 | P106 occupation = Q82955 (politician) | refs: none\nQ190418 | P25 mother = Q29441903 (Muzna) | refs: none\nQ190418 | P27 country of citizenship = Q1337854 (Emirate of Córdoba) | refs: none\nQ190418 | P27 country of citizenship = Q171740 (Caliphate of Córdoba) | refs: none\nQ190418 | P18 image = AtaiforDeGuadalajara-9100538 (cropped).jpg | refs: none\nQ190418 | P22 father = Q136659901 (Muhammad ibn Abdullah) | refs: none",
+  "lines": [
+   "Q190418 | label en = Abd-ar-Rahman III | label ar = عبد الرحمن الناصر لدين الله",
+   "Q190418 | P570 date of death = 961 | instance of = Q26961029 (statement with Gregorian date earlier than 1584) | refs: stated in = Q5375741 (Encyclopædia Britannica Online); P1417 = biography/Abd-al-Rahman-III; P1810 = Abd al-Rahman III || stated in = Q2664168 (Gran Enciclopèdia Catalana); P1296 = 0000140; P1810 = ‘Abd al-Raḥmān III de Còrdova",
+   "Q190418 | P570 date of death = 961 | refs: stated in = Q27668255 (?)"
+  ],
+  "referenced": true
+ }
+}

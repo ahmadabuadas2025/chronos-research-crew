@@ -1,0 +1,85 @@
+# Regions of the work grid. A cell is region × period.
+# bbox: [west, south, east, north] in degrees (WGS84). Regions may overlap; a point is assigned to
+# the smallest region whose box contains it (so the Levant wins over Arabia for Damascus).
+# importance: weight for the gap ranking (1 = normal). Owner-editable.
+regions:
+  - name: Mesopotamia
+    ar: بلاد الرافدين
+    bbox: [38.5, 29.0, 48.6, 37.5]
+    countries: [Iraq, Syria (east), Turkey (southeast), Iran (Khuzestan)]
+    importance: 1.4
+  - name: Levant
+    ar: بلاد الشام
+    bbox: [34.0, 29.4, 38.5, 37.0]
+    countries: [Syria, Lebanon, Palestine, Israel, Jordan]
+    importance: 1.3
+  - name: Egypt
+    ar: مصر
+    bbox: [24.7, 21.8, 35.9, 31.7]
+    countries: [Egypt]
+    importance: 1.3
+  - name: Arabia
+    ar: الجزيرة العربية
+    bbox: [34.5, 12.0, 60.0, 32.0]
+    countries: [Saudi Arabia, Yemen, Oman, United Arab Emirates, Qatar, Bahrain, Kuwait]
+    importance: 1.3
+  - name: Persia
+    ar: فارس
+    bbox: [44.0, 25.0, 63.5, 40.0]
+    countries: [Iran]
+    importance: 1.2
+  - name: Anatolia
+    ar: الأناضول
+    bbox: [26.0, 35.8, 44.8, 42.2]
+    countries: [Turkey]
+    importance: 1.1
+  - name: Caucasus
+    ar: القوقاز
+    bbox: [38.0, 38.8, 50.5, 44.5]
+    countries: [Georgia, Armenia, Azerbaijan, Russia (North Caucasus)]
+    importance: 0.8
+  - name: Central Asia
+    ar: آسيا الوسطى وما وراء النهر
+    bbox: [50.0, 35.0, 80.0, 48.0]
+    countries: [Uzbekistan, Turkmenistan, Tajikistan, Kyrgyzstan, Kazakhstan (south), Afghanistan (north)]
+    importance: 1.0
+  - name: Indian subcontinent
+    ar: شبه القارة الهندية
+    bbox: [60.5, 5.0, 97.5, 37.0]
+    countries: [India, Pakistan, Bangladesh, Sri Lanka, Nepal, Afghanistan (south-east)]
+    importance: 1.1
+  - name: China
+    ar: الصين
+    bbox: [73.5, 18.0, 135.0, 53.5]
+    countries: [China, Mongolia (south)]
+    importance: 1.0
+  - name: Maghreb
+    ar: المغرب العربي
+    bbox: [-17.5, 19.0, 24.7, 37.6]
+    countries: [Morocco, Algeria, Tunisia, Libya, Mauritania]
+    importance: 1.1
+  - name: Iberia
+    ar: الأندلس وشبه الجزيرة الإيبيرية
+    bbox: [-9.6, 35.9, 3.4, 43.9]
+    countries: [Spain, Portugal]
+    importance: 1.1
+  - name: Western Europe
+    ar: أوروبا الغربية
+    bbox: [-11.0, 41.5, 16.0, 61.0]
+    countries: [France, Italy (north), Germany, Low Countries, Britain, Ireland]
+    importance: 0.9
+  - name: Italy and the Balkans
+    ar: إيطاليا والبلقان
+    bbox: [6.5, 36.5, 30.0, 47.5]
+    countries: [Italy, Greece, Bulgaria, Serbia, Albania, Croatia, Bosnia, North Macedonia, Turkey (Thrace)]
+    importance: 1.0
+  - name: East Africa
+    ar: شرق أفريقيا
+    bbox: [28.0, -12.0, 52.0, 21.8]
+    countries: [Sudan, Ethiopia, Eritrea, Somalia, Kenya, Tanzania]
+    importance: 0.9
+  - name: West Africa
+    ar: غرب أفريقيا
+    bbox: [-17.5, 4.0, 16.0, 19.0]
+    countries: [Mali, Senegal, Niger, Nigeria, Ghana, Guinea, Burkina Faso]
+    importance: 0.9

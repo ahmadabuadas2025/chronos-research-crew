@@ -1,0 +1,17 @@
+[
+  {
+    "id": "abbasid-caliphate",
+    "polity_id": "abbasid-caliphate",
+    "wikidata_qid": "Q12536",
+    "basis": [],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-18",
+    "certainty": "high",
+    "source_ids": [
+      "wikidata"
+    ]
+  }
+]

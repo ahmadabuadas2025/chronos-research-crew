@@ -1,0 +1,49 @@
+/* Chronos Atlas palette (lib/design/tokens.ts): obsidian, panel, bronze, gold, parchment. */
+:root { --bg:#14110d; --panel:#1a1611; --bronze:#4a3d28; --gold:#c9a24a; --gold2:#f0d48a; --fg:#e9dcc0; --muted:#b5a88c;
+  --red:#d9776a; --green:#8fbf8a; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 "Segoe UI", system-ui, "Noto Naskh Arabic", sans-serif }
+header { display:flex; align-items:center; gap:24px; padding:12px 24px; border-bottom:1px solid var(--bronze); background:var(--panel); flex-wrap:wrap }
+h1 { font-size:20px; color:var(--gold); margin:0; letter-spacing:.02em }
+h2,h3,h4 { color:var(--gold2) }
+nav { display:flex; gap:4px; flex-wrap:wrap }
+.tab { color:var(--muted); text-decoration:none; padding:6px 12px; border-radius:6px }
+.tab.on, .tab:hover { color:var(--bg); background:var(--gold) }
+.lang { margin-inline-start:auto; color:var(--gold) }
+main { padding:20px 24px }
+a { color:var(--gold2) }
+.muted { color:var(--muted) }
+.warn { color:var(--red) }
+.ok { color:var(--green) }
+.card { background:var(--panel); border:1px solid var(--bronze); border-radius:10px; padding:14px 18px; margin-bottom:16px }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(360px,1fr)); gap:18px }
+.grid2.wide { grid-template-columns:minmax(280px,1fr) 3fr }
+table { border-collapse:collapse; width:100% }
+th, td { border-bottom:1px solid var(--bronze); padding:4px 6px; text-align:start; vertical-align:top }
+.scroll { overflow-x:auto }
+table.heat th.p { font-size:11px; writing-mode:vertical-rl; transform:rotate(180deg); white-space:nowrap }
+table.heat td { padding:1px; border:none }
+.cell { width:38px; height:28px; border:1px solid var(--bronze); border-radius:4px; cursor:pointer; color:var(--fg); font-size:11px;
+  background:rgba(201,162,74,var(--a)) }
+.cell:hover { outline:2px solid var(--gold2) }
+label { display:block; margin:6px 0 }
+input, select, textarea { background:var(--bg); color:var(--fg); border:1px solid var(--bronze); border-radius:6px; padding:6px 8px; font:inherit; width:100% }
+form.inline { display:inline-flex; gap:6px; align-items:center; flex-wrap:wrap }
+form.inline input { width:auto }
+button { background:var(--bronze); color:var(--fg); border:1px solid var(--gold); border-radius:6px; padding:6px 14px; cursor:pointer; margin:6px 0; font:inherit }
+button.gold { background:var(--gold); color:#2b2116; font-weight:600 }
+button.danger { border-color:var(--red) }
+button:disabled { opacity:.45; cursor:not-allowed }
+.rec { border-inline-start:3px solid var(--gold); padding:4px 12px; margin:12px 0; background:var(--panel) }
+.rec img { max-width:220px; border-radius:6px }
+.src { font-size:13px; margin:2px 0 2px 12px; color:var(--muted) }
+.diff del { color:var(--red) } .diff ins { color:var(--green); text-decoration:none }
+.events { font-family:ui-monospace, Consolas, monospace; font-size:13px; max-height:70vh; overflow:auto; background:var(--panel);
+  border:1px solid var(--bronze); border-radius:8px; padding:8px }
+.ev { padding:2px 0; border-bottom:1px dotted var(--bronze) }
+.ev .t { color:var(--gold) } .ev.provider_switch, .ev.limit_hit, .ev.warning, .ev.agent_error { color:var(--red) }
+.ev.changeset_written, .ev.run_finished, .ev.approval_path { color:var(--green) }
+.badge { font-size:11px; padding:1px 6px; border-radius:8px; background:var(--bronze) }
+.badge.pending, .badge.pr_opened { background:#3f5a34 } .badge.error { background:#6b2c25 }
+ul.runs { list-style:none; padding:0 }
+[dir=rtl] .src { margin:2px 12px 2px 0 }

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "wikidata",
+    "kind": "database",
+    "title": "Wikidata",
+    "authors": [],
+    "year": null,
+    "publisher": "Wikimedia Foundation",
+    "url": "https://www.wikidata.org/",
+    "doi": null,
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-18"
+  },
+  {
+    "id": "wikimedia-commons",
+    "kind": "database",
+    "title": "Wikimedia Commons",
+    "authors": [],
+    "year": null,
+    "publisher": "Wikimedia Foundation",
+    "url": "https://commons.wikimedia.org/",
+    "doi": null,
+    "license": {
+      "name": "various",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Licensing"
+    },
+    "version": null,
+    "accessed": 2026,
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-18"
+  }
+]

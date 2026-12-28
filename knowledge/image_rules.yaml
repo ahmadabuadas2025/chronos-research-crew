@@ -1,0 +1,61 @@
+# Image rules, enforced in code (chronos_research/checks.py), not left to a prompt.
+licence_allowlist:
+  # Commons "LicenseShortName" values (case-insensitive prefix match after normalising spaces).
+  - public domain
+  - pd
+  - cc0
+  - cc by
+  - cc-by
+  - cc by-sa
+  - cc-by-sa
+licence_blocklist:
+  # Never allowed even if a prefix above matches.
+  - nc
+  - nd
+  - fair use
+  - non-free
+# No images of prophets or companions. A subject that is a prophet or a companion (Chronos Atlas
+# figures.kind == prophet or is_companion) is refused; so is any file whose title, description or
+# categories name one of these (lower-case, matched on word boundaries).
+blocked_subject_terms:
+  - prophet
+  - muhammad
+  - mohammed
+  - mahomet
+  - rasul
+  - companion of the prophet
+  - sahaba
+  - sahabah
+  - abu bakr
+  - umar ibn al-khattab
+  - uthman ibn affan
+  - ali ibn abi talib
+  - fatimah
+  - khadijah
+  - aisha
+  - hasan ibn ali
+  - husayn ibn ali
+  - jesus
+  - isa ibn maryam
+  - moses
+  - musa
+  - abraham
+  - ibrahim
+  - noah
+  - nuh
+  - adam and eve
+  - joseph
+  - yusuf
+  - david
+  - dawud
+  - solomon
+  - sulayman
+  - mary
+  - maryam
+  - john the baptist
+  - yahya
+  - jonah
+  - yunus
+  - mi'raj
+  - miraj
+  - isra

@@ -1,0 +1,15 @@
+# Short rules learned from rejected change sets and records. Added automatically when you reject
+# something with a reason (Change Sets tab or `reject --reason`); edit or delete freely.
+# applies_to: planner | researcher | verifier (who gets the lesson in their prompt)
+# scope: region / period / kind it applies to (empty = everywhere)
+lessons:
+  - id: modern-founding-date
+    rule: "Don't use the founding date of the modern city for an ancient site."
+    applies_to: [researcher, verifier]
+    scope: {kind: city}
+    source: seed
+  - id: hijri-conversion
+    rule: "A Hijri year spans two Gregorian years: keep the range (e.g. 786–787) unless the source gives the Gregorian year itself."
+    applies_to: [researcher, verifier]
+    scope: {}
+    source: seed

@@ -1,0 +1,35 @@
+# fly launch --copy-config --dockerfile deploy/Dockerfile --no-deploy
+# fly volumes create lab_data --size 3
+# fly secrets set GROQ_API_KEY=... OPENROUTER_API_KEY=... SERPER_API_KEY=... GITHUB_TOKEN=... \
+#   CF_ACCESS_TEAM_DOMAIN=<team>.cloudflareaccess.com CF_ACCESS_AUD=<aud tag> LAB_IMPORT_TOKEN=<random>
+app = "chronos-research-lab"
+primary_region = "ams"
+
+[build]
+  dockerfile = "deploy/Dockerfile"   # run fly commands from the repo root with --config deploy/fly.toml
+
+[env]
+  RESEARCH_LAB_PUBLIC_URL = "https://lab.example.org"   # your Cloudflare-protected hostname
+  AUTO_PR = "false"
+  AGENT_RUN_BUDGET_USD = "0"
+
+[mounts]
+  source = "lab_data"
+  destination = "/data"
+
+[http_service]
+  internal_port = 8765
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+  [[http_service.checks]]
+    grace_period = "20s"
+    interval = "60s"
+    method = "GET"
+    path = "/healthz"
+    timeout = "5s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "1gb"

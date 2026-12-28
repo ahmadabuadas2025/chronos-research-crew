@@ -1,0 +1,44 @@
+[
+  {
+    "id": "abbasid-caliphate",
+    "name": {
+      "en": "Abbasid Caliphate",
+      "ar": "الدولة العباسية",
+      "ar_reviewed": false
+    },
+    "kind": "caliphate",
+    "valid": {
+      "start": 750,
+      "end": 1259
+    },
+    "color": null,
+    "capitals": [
+      {
+        "name": {
+          "en": "Baghdad",
+          "ar": "بغداد",
+          "ar_reviewed": false
+        },
+        "lon": 44.3661,
+        "lat": 33.3153,
+        "valid": {
+          "start": 763,
+          "end": 1258
+        },
+        "wikidata_qid": "Q1530"
+      }
+    ],
+    "wikidata_qid": "Q12536",
+    "seshat_id": null,
+    "languages": [],
+    "created_by": "agent",
+    "agent_model": "claude-opus-5-5",
+    "verified_by": null,
+    "review_status": "draft",
+    "updated_at": "2026-12-18",
+    "certainty": "medium",
+    "source_ids": [
+      "wikidata"
+    ]
+  }
+]

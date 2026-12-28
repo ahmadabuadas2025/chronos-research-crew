@@ -1,0 +1,13 @@
+id: pilot-mesopotamia-750-950
+mode: gap-fill
+region: Mesopotamia
+period: 750–950
+focus: islamic
+want: [events, figures, cities, documents, images]
+max_records: 50
+budget_usd: 0            # 0 = free providers only
+sources_prefer: [wikidata, iranica, openiti, pleiades]
+sources_exclude: []
+languages: [en, ar]
+target_records: []
+origin: cli
