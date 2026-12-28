@@ -211,30 +211,3 @@ def test_pr_body_states_the_approval_path():
     assert "automatic (AUTO_PR=true)" in pr_body(cs, {"path": "auto"})
     assert "manual" in pr_body(cs, {"path": "manual", "by": "Ahmad"})
 
-
-def test_nightly_hand_over_lands_in_pending_only(patched, monkeypatch, workspace):
-    from fastapi.testclient import TestClient
-    from chronos_research import package
-    from chronos_research.web.app import app
-    res = flow.run_brief(brief(), steps=FakeSteps())
-    data = package.bundle(res["changeset_id"])
-    assert data["snapshots"]
-    # the lab is another machine: start from empty folders
-    import shutil
-    shutil.rmtree(settings.PENDING / res["changeset_id"])
-    shutil.rmtree(settings.SNAPSHOTS)
-    monkeypatch.setattr(fetch, "_INDEX", None)
-    monkeypatch.setenv("LAB_IMPORT_TOKEN", "s3cret")
-    client = TestClient(app)
-    assert client.post("/api/import", json=data, headers={"X-Lab-Token": "wrong"}).status_code == 403
-    tampered = json.loads(json.dumps(data))
-    tampered["snapshots"][0]["text"] += " forged"
-    assert client.post("/api/import", json=tampered, headers={"X-Lab-Token": "s3cret"}).status_code == 400
-    r = client.post("/api/import", json=data, headers={"X-Lab-Token": "s3cret"})
-    assert r.status_code == 200 and r.json()["status"] == "pending"
-    status, folder = approval.find(res["changeset_id"])
-    assert status == "pending"
-    # quotes re-check against the imported snapshots: only the real disputed-date blocker remains
-    blockers = approval.approval_blockers(folder)
-    assert blockers and all("battle-testfield" in b for b in blockers)
-    assert client.post("/api/import", json=data, headers={"X-Lab-Token": "s3cret"}).status_code == 400  # no overwrite

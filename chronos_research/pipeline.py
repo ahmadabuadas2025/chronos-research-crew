@@ -349,7 +349,7 @@ def step_research(ctx: Ctx) -> None:
         return step_research_verify_fix(ctx)
     results = ctx.state.setdefault("research", {})
     todo = [s for s in ctx.state["sub_cells"] if s not in results]
-    with ThreadPoolExecutor(max_workers=min(2, max(1, len(todo)))) as pool:
+    with ThreadPoolExecutor(max_workers=min(settings.research_parallel(), max(1, len(todo)))) as pool:
         for res in pool.map(lambda s: research_sub(ctx, s), todo):
             results[res["sub_cell"]] = res
             ctx.run.write_json(f"02_research_{res['sub_cell'].replace('–', '-')}.json", res)

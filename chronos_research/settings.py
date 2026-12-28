@@ -8,7 +8,7 @@ from pathlib import Path
 import yaml
 from dotenv import load_dotenv
 
-ROOT = Path(os.getenv("CHRONOS_LAB_HOME") or Path(__file__).resolve().parent.parent)
+ROOT = Path(__file__).resolve().parent.parent  # the project: code, knowledge/ (rules), evals/ (test set)
 load_dotenv(ROOT / ".env")
 # Unattended runs: no telemetry and no interactive "View trace?" prompt from CrewAI.
 os.environ.setdefault("CREWAI_TELEMETRY_OPT_OUT", "true")
@@ -16,26 +16,74 @@ os.environ.setdefault("CREWAI_TRACING_ENABLED", "false")
 os.environ.setdefault("OTEL_SDK_DISABLED", "true")
 
 KNOWLEDGE = ROOT / "knowledge"
-BRIEFS = ROOT / "briefs"
-RUNS = ROOT / "runs"
-SNAPSHOTS = ROOT / "snapshots"
-CACHE = ROOT / "cache"
-CHANGESETS = ROOT / "changesets"
-PENDING = CHANGESETS / "pending"
-APPROVED = CHANGESETS / "approved"
-REJECTED = CHANGESETS / "rejected"
-APPROVALS_LOG = CHANGESETS / "approvals.jsonl"
 EVALS = ROOT / "evals"
-LESSONS = Path(os.getenv("LESSONS_FILE") or KNOWLEDGE / "lessons.yaml")
-STATS = KNOWLEDGE / "stats.json"
+
+# Everything the crew writes lives under ONE folder, CREW_DATA_DIR (default ./data, relative to the
+# project). Moving the crew elsewhere later (e.g. a GitHub Actions worker) means moving this folder.
+DATA: Path
+BRIEFS: Path
+RUNS: Path
+SNAPSHOTS: Path
+CACHE: Path
+CHANGESETS: Path
+PENDING: Path
+APPROVED: Path
+REJECTED: Path
+APPROVALS_LOG: Path
+LESSONS: Path
+DEMOTED: Path
+STATS: Path
+EVAL_HISTORY: Path
+EVAL_RUNS: Path
+
+
+def data_dir_from_env() -> Path:
+    raw = os.getenv("CREW_DATA_DIR", "").strip() or "data"
+    p = Path(os.path.expanduser(raw))
+    return (p if p.is_absolute() else ROOT / p).resolve()
+
+
+def set_data_dir(path: Path | str) -> Path:
+    """Point every state path at `path` (used at import, and by tests)."""
+    global DATA, BRIEFS, RUNS, SNAPSHOTS, CACHE, CHANGESETS, PENDING, APPROVED, REJECTED, APPROVALS_LOG
+    global LESSONS, DEMOTED, STATS, EVAL_HISTORY, EVAL_RUNS
+    DATA = Path(path)
+    BRIEFS = DATA / "briefs"
+    RUNS = DATA / "runs"
+    SNAPSHOTS = DATA / "snapshots"
+    CACHE = DATA / "cache"
+    CHANGESETS = DATA / "changesets"
+    PENDING = CHANGESETS / "pending"
+    APPROVED = CHANGESETS / "approved"
+    REJECTED = CHANGESETS / "rejected"
+    APPROVALS_LOG = CHANGESETS / "approvals.jsonl"
+    LESSONS = DATA / "lessons.yaml"          # seeded from knowledge/lessons.yaml on first use
+    DEMOTED = DATA / "demoted_domains.yaml"  # source domains a person chose to demote
+    STATS = DATA / "stats.json"
+    EVAL_HISTORY = DATA / "evals" / "history.jsonl"
+    EVAL_RUNS = DATA / "evals" / "runs"
+    return DATA
+
+
+set_data_dir(data_dir_from_env())
 
 USER_AGENT = ("ChronosResearchCrew/0.1 (history research for the Chronos Atlas project; read-only; "
               "https://github.com/ahmadabuadas2025/chronos-research-crew)")
 
 
 def ensure_dirs() -> None:
-    for p in (BRIEFS, RUNS, SNAPSHOTS, CACHE, PENDING, APPROVED, REJECTED):
+    for p in (BRIEFS, RUNS, SNAPSHOTS, CACHE, PENDING, APPROVED, REJECTED, EVAL_RUNS):
         p.mkdir(parents=True, exist_ok=True)
+    if not LESSONS.exists() and (KNOWLEDGE / "lessons.yaml").exists():
+        LESSONS.write_text((KNOWLEDGE / "lessons.yaml").read_text(encoding="utf-8"), encoding="utf-8")
+
+
+def demoted_domains() -> list[str]:
+    """Domains demoted by a person (in the data folder) plus any listed in knowledge/source_tiers.yaml."""
+    out = list(load_yaml("source_tiers.yaml").get("demoted") or [])
+    if DEMOTED.exists():
+        out += list((yaml.safe_load(DEMOTED.read_text(encoding="utf-8")) or {}).get("demoted") or [])
+    return sorted(set(out))
 
 
 @lru_cache(maxsize=None)
@@ -175,3 +223,8 @@ def limits() -> dict:
     return {"max_iter": env_int("AGENT_MAX_ITER", 8),
             "max_execution_time": env_int("AGENT_MAX_EXECUTION_SECONDS", 300),
             "max_tokens": env_int("AGENT_MAX_TOKENS_PER_TASK", 4000)}
+
+
+def research_parallel() -> int:
+    """Researchers working at once (one per sub-cell). 1 is gentler on a low-RAM machine."""
+    return max(1, min(4, env_int("RESEARCH_PARALLEL", 2)))

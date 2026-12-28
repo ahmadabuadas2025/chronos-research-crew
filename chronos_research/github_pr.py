@@ -4,7 +4,7 @@ Hard rules, enforced by `_guard` on every GitHub API call (and tested in tests/t
 - only the GitHub REST endpoints below; no DELETE, no merge endpoint, no auto-merge, no GraphQL;
 - refs may only be created or moved under refs/heads/agents/research-crew-*; main (and any other
   branch) is never written; a ref update is never forced;
-- only a change set in changesets/approved/ can be sent.
+- only a change set in data/changesets/approved/ can be sent.
 The branch name starts with agents/ so Chronos Atlas's agent-checks treat it as an agent PR
 (the religious-drafts rule is strict there). Chronos Atlas's own CI and auto-merge rules decide
 whether it is merged; this code never merges.
@@ -170,7 +170,7 @@ def pr_body(cs: ChangeSet, approval: dict | None = None) -> str:
 def open_pr(cs: ChangeSet, token: str | None = None, approval: dict | None = None) -> dict:
     """Create agents/research-crew-<cell>-<date>, commit the records, open a PR. Never merges."""
     if not (settings.APPROVED / cs.id).is_dir():
-        raise PRError("only an approved change set (changesets/approved/) can be sent")
+        raise PRError("only an approved change set (data/changesets/approved/) can be sent")
     repo = _repo()
     base = _call("GET", f"/repos/{repo}/git/ref/heads/main", token=token)
     base_sha = base["object"]["sha"]
@@ -198,3 +198,64 @@ def open_pr(cs: ChangeSet, token: str | None = None, approval: dict | None = Non
     pr = _call("POST", f"/repos/{repo}/pulls", {"title": title, "head": branch, "base": "main",
                                                  "body": pr_body(cs, approval), "maintainer_can_modify": True}, token=token)
     return {"url": pr.get("html_url"), "number": pr.get("number"), "branch": branch}
+
+
+# ---------------------------------------------------------------- token check (doctor): GET requests only
+
+
+def _probe(path: str, token: str) -> httpx.Response:
+    """A read-only GET for the token check. Never used to change anything."""
+    return httpx.get(API + path, timeout=20, headers={
+        "Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28", "User-Agent": settings.USER_AGENT})
+
+
+def token_report(token: str | None = None) -> list[tuple[str, str, str]]:
+    """Check GITHUB_TOKEN without writing anything. Returns (status, check, detail) rows,
+    status one of ok / warn / fail / info."""
+    token = (token if token is not None else os.getenv("GITHUB_TOKEN") or "").strip()
+    repo = _repo()
+    if not token:
+        return [("warn", "GITHUB_TOKEN", "not set: change sets can be approved but no PR can be opened")]
+    rows: list[tuple[str, str, str]] = []
+    try:
+        me = _probe("/user", token)
+    except httpx.HTTPError as exc:
+        return [("fail", "GitHub reachable", f"{type(exc).__name__}: {str(exc)[:120]}")]
+    if me.status_code == 401:
+        return [("fail", "GITHUB_TOKEN valid", "GitHub rejected the token (expired or revoked)")]
+    if token.startswith("github_pat_"):
+        rows.append(("ok", "token type", "fine-grained"))
+    else:
+        scopes = me.headers.get("X-OAuth-Scopes", "")
+        rows.append(("fail", "token type", f"classic token (scopes: {scopes or 'none'}); it reaches every repo you can. "
+                     "Use a fine-grained token limited to Chronos-Atlas"))
+    exp = me.headers.get("github-authentication-token-expiration")
+    rows.append(("info", "token expires", exp or "no expiry date"))
+    r = _probe(f"/repos/{repo}", token)
+    if r.status_code != 200:
+        rows.append(("fail", f"access to {repo}", f"HTTP {r.status_code}: grant the token this repository"))
+        return rows
+    private = r.json().get("private")
+    rows.append(("ok", f"access to {repo}", "private repo" if private else "public repo"))
+    others = _probe("/user/repos?per_page=100&affiliation=owner,collaborator,organization_member", token)
+    if others.status_code == 200:
+        extra = [x["full_name"] for x in others.json()
+                 if x["full_name"].lower() != repo.lower() and x.get("private")]
+        rows.append(("warn" if extra else "ok", "limited to Chronos-Atlas",
+                     f"also reaches private repos: {', '.join(extra[:5])}" if extra else "no other private repository"))
+    for label, path in (("Contents: read", f"/repos/{repo}/contents/"),
+                        ("Pull requests: read", f"/repos/{repo}/pulls?per_page=1")):
+        c = _probe(path, token).status_code
+        rows.append(("ok" if c == 200 else "fail", label, f"HTTP {c}"))
+    # Permissions it should NOT have. 403/404 is the good answer here.
+    for label, path in (("no Webhooks permission", f"/repos/{repo}/hooks"),
+                        ("no Secrets permission", f"/repos/{repo}/actions/secrets"),
+                        ("no Administration permission", f"/repos/{repo}/actions/permissions")):
+        c = _probe(path, token).status_code
+        rows.append(("ok" if c in (403, 404) else "warn", label,
+                     "refused, as it should be" if c in (403, 404) else f"HTTP {c}: the token has more than it needs"))
+    rows.append(("info", "Contents/Pull requests: write",
+                 "GitHub does not show write permissions without a write; the doctor never writes. "
+                 "They are used (and checked) when the first approved change set opens its PR"))
+    return rows

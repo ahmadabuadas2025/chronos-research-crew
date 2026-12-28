@@ -104,7 +104,7 @@ def brief(region: Optional[str] = typer.Option(None), period: Optional[str] = ty
         con.print("Give --region and --period, --question, --issue or --record."); raise typer.Exit(1)
     p = briefs.save(b)
     con.print(p.read_text(encoding="utf-8"))
-    con.print(f"[green]Saved {p}.[/green] Start it with: python -m chronos_research run {p.relative_to(settings.ROOT)}")
+    con.print(f"[green]Saved {p}.[/green] Start it with: python -m chronos_research run {p}")
 
 
 @app.command("list")
@@ -171,7 +171,7 @@ def eval_cmd(providers: Optional[str] = typer.Option(None, help="Comma-separated
     """Run research → verify → resolve on evals/golden.yaml; report accuracy, recall, traps and cost."""
     from . import evals
     res = evals.run_eval(providers.split(",") if providers else None, limit=limit, offline=offline)
-    t = Table(title="Eval results (evals/history.jsonl)")
+    t = Table(title="Eval results (data/evals/history.jsonl)")
     for col in ("Provider/model", "Cases", "Accuracy", "Recall", "Traps caught", "Requests", "Cost", "Error"):
         t.add_column(col)
     for r in res:
@@ -182,8 +182,27 @@ def eval_cmd(providers: Optional[str] = typer.Option(None, help="Comma-separated
 
 
 @app.command()
-def nightly(dry: bool = typer.Option(False, help="Only write the brief, do not run"),
-            send: bool = typer.Option(False, help="Send the pending change set to RESEARCH_LAB_PUBLIC_URL")) -> None:
+def doctor(llm: bool = typer.Option(True, "--llm/--no-llm", help="Send one tiny request to each provider"),
+           github: bool = typer.Option(True, "--github/--no-github", help="Check GITHUB_TOKEN (read-only)")) -> None:
+    """Check this computer: Python, keys (names only), providers, GitHub token scope, disk, RAM."""
+    from . import doctor as doc
+    rows = doc.run(llm=llm, github=github)
+    t = Table(title=f"Doctor · data folder {settings.DATA}")
+    t.add_column("")
+    t.add_column("Check")
+    t.add_column("Result")
+    mark = {"ok": "[green]OK[/green]", "warn": "[yellow]WARN[/yellow]", "fail": "[red]FAIL[/red]", "info": "[dim]info[/dim]"}
+    for status, check, detail in rows:
+        t.add_row(mark[status], check, detail)
+    con.print(t)
+    fails = sum(1 for r in rows if r[0] == "fail")
+    warns = sum(1 for r in rows if r[0] == "warn")
+    con.print(f"{fails} failed, {warns} warnings." if fails or warns else "[green]All good.[/green]")
+    raise typer.Exit(1 if fails else 0)
+
+
+@app.command()
+def nightly(dry: bool = typer.Option(False, help="Only write the brief, do not run")) -> None:
     """Pick the top gap cell, write a gap-fill brief and run it to a pending change set."""
     from . import approval, atlas, briefs, flow
     pending = {tuple(x["cell"].split(" × ")) for x in approval.list_changesets("pending")}
@@ -194,16 +213,7 @@ def nightly(dry: bool = typer.Option(False, help="Only write the brief, do not r
     if not dry:
         res = flow.run_brief(b)
         con.print(res["message"])
-        if send and res.get("changeset_id"):
-            from .package import send_to_lab
-            con.print(send_to_lab(res["changeset_id"]))
 
-
-@app.command("send-to-lab")
-def send_to_lab_cmd(changeset_id: str) -> None:
-    """Send a pending change set (with its snapshots) to the deployed lab; it stays pending there."""
-    from .package import send_to_lab
-    con.print(send_to_lab(changeset_id))
 
 
 @app.command()

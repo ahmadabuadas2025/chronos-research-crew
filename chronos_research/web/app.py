@@ -79,22 +79,6 @@ def healthz() -> dict:
     return {"ok": True}
 
 
-@app.post("/api/import")
-async def api_import(request: Request) -> JSONResponse:
-    """Receive a pending change set from the nightly runner. It lands in Pending only: a person still approves."""
-    import hmac
-    from ..package import import_bundle
-    want = os.getenv("LAB_IMPORT_TOKEN", "")
-    got = request.headers.get("X-Lab-Token", "")
-    if not want or not hmac.compare_digest(want, got):
-        raise HTTPException(403, "bad or missing X-Lab-Token")
-    try:
-        folder = import_bundle(await request.json())
-    except (ValueError, KeyError) as exc:
-        raise HTTPException(400, str(exc)[:300])
-    return JSONResponse({"ok": True, "changeset_id": folder.name, "status": "pending"})
-
-
 # ---------------------------------------------------------------- helpers
 
 def e(x) -> str:
@@ -479,7 +463,7 @@ def settings_tab(request: Request, check: int = 0):
                    f"<td>{e(status.get(c['provider'], {}).get('message', '—'))}</td><td>{used.get(c['provider'], 0)}</td>"
                    f"<td>{e(QUOTA.get(c['provider'], '?'))}</td></tr>" for c in chain)
     hist = []
-    hp = settings.EVALS / "history.jsonl"
+    hp = settings.EVAL_HISTORY
     if hp.exists():
         for line in hp.read_text(encoding="utf-8").splitlines()[-30:]:
             try:
@@ -503,8 +487,9 @@ def settings_tab(request: Request, check: int = 0):
             f"<p>Budget cap AGENT_RUN_BUDGET_USD = ${settings.run_budget_usd():.2f} (0 = free providers only) · "
             f"LLM_MAX_RPM = {settings.max_rpm()} · VERIFIER_PROVIDER = {e(os.getenv('VERIFIER_PROVIDER') or 'chain')} · "
             f"AUTO_PR = {'on' if settings.auto_pr() else 'off'}</p>"
-            f"<p>Schedule: nightly GitHub Actions run (.github/workflows/nightly.yml, 02:30 UTC) picks the top gap cell, "
-            f"stops at a pending change set and sends it here ({'import on' if os.getenv('LAB_IMPORT_TOKEN') else 'LAB_IMPORT_TOKEN not set: import off'}).</p></div>"
+            f"<p>Schedule: optional nightly run on this computer (<code>python -m chronos_research nightly</code> from Windows "
+            f"Task Scheduler, see README) picks the top gap cell and stops at a pending change set. "
+            f"Data folder: <code>{e(settings.DATA)}</code></p></div>"
             f"<div class='card'><h3>Eval history</h3><table><tr><th>When</th><th>Model</th><th>Cases</th><th>Accuracy</th>"
             f"<th>Recall</th><th>Traps</th><th>Cost</th></tr>{''.join(hist) or '<tr><td colspan=7>No eval yet</td></tr>'}</table></div></div>"
             f"<div class='grid2'><div class='card'><h3>Approval rates</h3>{rates}<h4>Suggested demotions</h4><ul>{sugg or '<li>none</li>'}</ul></div>"

@@ -69,3 +69,26 @@ def test_tier_rule_never_picks_between_equal_tiers():
         ConflictValue(value="1193", claim_ids=["a"], urls=["u1"], best_tier=1),
         ConflictValue(value="1192", claim_ids=["b"], urls=["u2"], best_tier=3)])
     assert tier_rule(c).chosen == "1193" and c.status == "resolved"
+
+
+def test_all_state_lives_under_the_data_dir(workspace, monkeypatch):
+    from pathlib import Path
+    from chronos_research import settings
+    data = settings.DATA
+    for name in ("BRIEFS", "RUNS", "SNAPSHOTS", "CACHE", "CHANGESETS", "PENDING", "APPROVED", "REJECTED",
+                 "APPROVALS_LOG", "LESSONS", "DEMOTED", "STATS", "EVAL_HISTORY", "EVAL_RUNS"):
+        assert data in Path(getattr(settings, name)).parents, name
+    assert settings.LESSONS.exists()  # seeded from knowledge/lessons.yaml
+    monkeypatch.setenv("CREW_DATA_DIR", "elsewhere/state")
+    assert settings.data_dir_from_env() == (settings.ROOT / "elsewhere" / "state").resolve()
+    monkeypatch.setenv("CREW_DATA_DIR", "")
+    assert settings.data_dir_from_env() == (settings.ROOT / "data").resolve()
+
+
+def test_demotion_is_written_to_the_data_dir_only(workspace):
+    from chronos_research import lessons, settings, tiers
+    before = (settings.KNOWLEDGE / "source_tiers.yaml").read_text(encoding="utf-8")
+    assert tiers.tier_of("https://www.britannica.com/x") == 2
+    lessons.confirm_demotion("britannica.com", by="Ahmad")
+    assert tiers.tier_of("https://www.britannica.com/x") == 3
+    assert (settings.KNOWLEDGE / "source_tiers.yaml").read_text(encoding="utf-8") == before

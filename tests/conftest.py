@@ -19,17 +19,13 @@ for k in ("GROQ_API_KEY", "GEMINI_API_KEY", "OPENROUTER_API_KEY", "CEREBRAS_API_
 
 @pytest.fixture(autouse=True)
 def workspace(tmp_path, monkeypatch):
+    """Every test gets its own empty CREW_DATA_DIR."""
     from chronos_research import atlas, fetch, settings
-    for name, sub in (("RUNS", "runs"), ("SNAPSHOTS", "snapshots"), ("CACHE", "cache"), ("BRIEFS", "briefs"),
-                      ("PENDING", "changesets/pending"), ("APPROVED", "changesets/approved"),
-                      ("REJECTED", "changesets/rejected"), ("APPROVALS_LOG", "changesets/approvals.jsonl"),
-                      ("STATS", "stats.json")):
-        monkeypatch.setattr(settings, name, tmp_path / sub)
-    lessons_file = tmp_path / "lessons.yaml"
-    lessons_file.write_text((settings.KNOWLEDGE / "lessons.yaml").read_text(encoding="utf-8"), encoding="utf-8")
-    monkeypatch.setattr(settings, "LESSONS", lessons_file)
+    old = settings.DATA
+    settings.set_data_dir(tmp_path / "data")
     monkeypatch.setattr(fetch, "_INDEX", None)
     settings.ensure_dirs()
     atlas.clear_cache()
     yield tmp_path
+    settings.set_data_dir(old)
     atlas.clear_cache()

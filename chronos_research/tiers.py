@@ -2,7 +2,7 @@
 
 Tier 1: scholarly sources (and Wikidata statements that carry their own reference).
 Tier 2: museums, national libraries, Britannica. Tier 3: everything else (never counts).
-Domains you demoted after a low approval rate (knowledge/source_tiers.yaml `demoted`) move down
+Domains you demoted after a low approval rate (data/demoted_domains.yaml, confirmed on Settings) move down
 one tier here, in this crew only: the atlas CI keeps its own list.
 """
 from __future__ import annotations
@@ -48,7 +48,7 @@ def tier_of(url: str, quote: str = "", excerpt: str = "") -> int:
         base = 2
     else:
         base = 3
-    if registrable_domain(url) in (c.get("demoted") or []):
+    if registrable_domain(url) in settings.demoted_domains():
         base = min(3, base + 1)
     return base
 

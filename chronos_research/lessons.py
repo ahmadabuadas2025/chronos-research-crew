@@ -23,6 +23,8 @@ MIN_DECISIONS = 5
 
 def load() -> list[dict]:
     if not settings.LESSONS.exists():
+        settings.ensure_dirs()
+    if not settings.LESSONS.exists():
         return []
     return (yaml.safe_load(settings.LESSONS.read_text(encoding="utf-8")) or {}).get("lessons") or []
 
@@ -127,7 +129,7 @@ def rebuild_stats() -> dict:
 
 
 def demotion_suggestions(stats: dict) -> list[dict]:
-    demoted = set(settings.load_yaml("source_tiers.yaml").get("demoted") or [])
+    demoted = set(settings.demoted_domains())
     out = []
     for r in stats.get("domain", []):
         n = r["approved"] + r["rejected"]
@@ -148,15 +150,13 @@ def load_stats() -> dict:
 
 def confirm_demotion(domain: str, by: str) -> None:
     """Only called when a person confirms a suggestion on the Settings tab."""
-    p = settings.KNOWLEDGE / "source_tiers.yaml"
-    text = p.read_text(encoding="utf-8")
-    data = yaml.safe_load(text)
-    demoted = list(data.get("demoted") or [])
+    demoted = settings.demoted_domains()
     if domain not in demoted:
         demoted.append(domain)
-    new = re.sub(r"^demoted:.*$", "demoted: " + json.dumps(demoted), text, flags=re.M)
-    p.write_text(new, encoding="utf-8")
-    settings.load_yaml.cache_clear()
+    settings.DEMOTED.parent.mkdir(parents=True, exist_ok=True)
+    settings.DEMOTED.write_text("# Source domains demoted one tier after a low approval rate (confirmed on Settings).\n"
+                                + yaml.safe_dump({"demoted": sorted(set(demoted))}), encoding="utf-8")
+    settings.APPROVALS_LOG.parent.mkdir(parents=True, exist_ok=True)
     with open(settings.APPROVALS_LOG, "a", encoding="utf-8") as f:
         f.write(json.dumps({"timestamp": datetime.now(timezone.utc).isoformat(), "action": "demote_domain",
                             "by": by, "domain": domain}) + "\n")

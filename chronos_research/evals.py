@@ -3,7 +3,7 @@
 Runs the research → verify → resolve steps on evals/golden.yaml for each provider/model and
 reports accuracy, recall, traps caught, requests and cost. Run it whenever a model, prompt or
 provider changes, and before switching on a new model for real runs. Results are appended to
-evals/history.jsonl (shown on the Settings tab); per-case details go to evals/runs/.
+data/evals/history.jsonl (shown on the Settings tab); per-case details go to data/evals/runs/.
 
 The researcher gets each case's source pages (no tool calls, so a run costs about 20 requests per
 provider); every answer then goes through the same code as a real run: quote check against the
@@ -30,7 +30,6 @@ from . import tiers
 GOLDEN = settings.EVALS / "golden.yaml"
 FIXTURES = settings.EVALS / "fixtures"
 RESOLVED = FIXTURES / "resolved.json"
-HISTORY = settings.EVALS / "history.jsonl"
 QUESTION = {"when": "In what year did the {s} take place?", "founded": "In what year was {s} founded?",
             "died": "In what year did {s} die?", "born": "In what year was {s} born?"}
 
@@ -234,7 +233,7 @@ def run_eval(providers: list[str] | None = None, limit: int = 0, offline: bool =
     if providers:
         cands = [c for c in settings.llm_candidates(budget_usd=1.0) if c["provider"] in providers]
     out = []
-    (settings.EVALS / "runs").mkdir(parents=True, exist_ok=True)
+    settings.EVAL_RUNS.mkdir(parents=True, exist_ok=True)
     for cfg in cands:
         run = RunLog("eval", label=f"eval {cfg['provider']}")
         ledger = Ledger()
@@ -255,9 +254,10 @@ def run_eval(providers: list[str] | None = None, limit: int = 0, offline: bool =
                "tokens": sum(v["prompt_tokens"] + v["completion_tokens"] for v in ledger.data["by_model"].values()),
                "dropped_cases": len(dropped), "error": err, "run_id": run.run_id}
         stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
-        (settings.EVALS / "runs" / f"{stamp}-{cfg['provider']}.json").write_text(
+        (settings.EVAL_RUNS / f"{stamp}-{cfg['provider']}.json").write_text(
             json.dumps({"summary": row, "dropped": dropped, "results": results}, ensure_ascii=False, indent=1), encoding="utf-8")
-        with open(HISTORY, "a", encoding="utf-8") as f:
+        settings.EVAL_HISTORY.parent.mkdir(parents=True, exist_ok=True)
+        with open(settings.EVAL_HISTORY, "a", encoding="utf-8") as f:
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
         out.append(row)
     return out

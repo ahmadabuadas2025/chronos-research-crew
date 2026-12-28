@@ -12,18 +12,55 @@ new `agents/research-crew-…` branch. Chronos Atlas's own CI checks and merge r
 blockers** opens its PR right after the run. The run log and the PR body both say which path was used
 (`Approval path: automatic (AUTO_PR=true)` or `manual — approved by <name>`). It still never merges.
 
-## Quick start (phase 1, local)
+## Run locally
 
-```bash
-python -m venv .venv && .venv/Scripts/activate        # Windows; source .venv/bin/activate elsewhere
-pip install -e ".[dev]"
-cp .env.example .env                                  # add at least one free LLM key + SERPER_API_KEY
-python -m chronos_research check-llm                  # tests each provider in the chain
-python -m chronos_research web                        # http://127.0.0.1:8765
-```
+Stage 1 runs on your own computer only. Everything the crew writes goes under one folder,
+`CREW_DATA_DIR` (default `./data`, git-ignored): briefs, runs, change sets, page snapshots, the fetch
+cache, lessons, demoted domains and eval history. Copy or move that folder and the crew's state moves with it.
+
+1. **Install** (Python 3.11–3.13):
+   ```powershell
+   cd chronos-research-crew
+   python -m venv .venv
+   .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
+   pip install -e ".[dev]"
+   ```
+2. **Keys**: `copy .env.example .env` (macOS/Linux: `cp`) and fill in at least one free LLM key
+   (Groq, Gemini, OpenRouter or Cerebras) and `SERPER_API_KEY`. Add `GITHUB_TOKEN` only when you
+   want approved change sets to open PRs (see [GitHub token](#github-token)).
+3. **Check the computer**: `python -m chronos_research doctor` (Python, keys by name only, provider
+   reachability, GitHub token scope, free disk and RAM). On a machine with little free RAM, set
+   `RESEARCH_PARALLEL=1` in `.env`.
+4. **Check the models**: `python -m chronos_research check-llm`
+5. **Run the test set**: `python -m chronos_research eval` (accuracy and traps per provider/model).
+6. **Open the dashboard**: `python -m chronos_research web` → http://127.0.0.1:8765
+7. **Run a brief** from the dashboard (Coverage → click a cell → Start), or from the terminal:
+   ```powershell
+   python -m chronos_research run briefs/pilot-mesopotamia-750-950.yaml
+   ```
+   It stops at a pending change set; review and approve it on the Change Sets tab.
 
 Chronos Atlas data is read from a local clone (`CHRONOS_ATLAS_DIR`, default `~/chronos-atlas`) or, if
 there is none, from GitHub. Run `git pull` in the clone first so coverage and dedupe use current data.
+
+### Optional: a nightly run with Windows Task Scheduler
+
+`python -m chronos_research nightly` picks the top gap cell, writes a brief and runs it to a pending
+change set (it never opens a PR unless `AUTO_PR=true`). To run it every night at 02:30, in PowerShell:
+
+```powershell
+$dir = "$HOME\chronos-research-crew"
+$action = New-ScheduledTaskAction -Execute "$dir\.venv\Scripts\python.exe" `
+  -Argument "-m chronos_research nightly" -WorkingDirectory $dir
+$trigger = New-ScheduledTaskTrigger -Daily -At 2:30am
+$opts = New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 2)
+Register-ScheduledTask -TaskName "Chronos Research Crew nightly" -Action $action -Trigger $trigger -Settings $opts
+```
+
+It runs while you are signed in; `-StartWhenAvailable` catches up after the computer was off.
+Progress is in `data/runs/<run_id>/events.jsonl` and on the Agents tab. Test it now with
+`Start-ScheduledTask "Chronos Research Crew nightly"`; remove it with
+`Unregister-ScheduledTask "Chronos Research Crew nightly"`.
 
 ## CLI
 
@@ -33,13 +70,14 @@ there is none, from GitHub. Run `git pull` in the clone first so coverage and de
 | `coverage` | Print the gap ranking per cell |
 | `brief --region Mesopotamia --period 750–950` | Write a gap-fill brief (also `--question "…"`, `--issue <url>`, `--record figures/<id>`) |
 | `run briefs/<id>.yaml` | Run a brief to a pending change set |
-| `resume <run_id>` | Continue a stopped run from `runs/<run_id>/state.json` |
+| `resume <run_id>` | Continue a stopped run from `data/runs/<run_id>/state.json` |
 | `list` | Pending / approved / rejected change sets |
 | `approve <id> --by NAME` | Approve and open the PR (`--no-pr` to only approve) |
 | `reject <id> --by NAME --reason "…"` | Reject; the reason becomes a lesson (`--record table/id` for one record) |
 | `open-pr <id>` | Retry the PR of an approved change set |
 | `eval` | Run the test set (below) per provider/model |
-| `nightly [--send]` | Top gap cell → brief → run → pending (and send to the deployed lab) |
+| `nightly` | Top gap cell → brief → run → pending |
+| `doctor` | Check Python, keys (names only), providers, GitHub token scope, disk and RAM (`--no-llm` to skip model calls) |
 | `check-llm` | One tiny request per provider |
 
 ## How a run works
@@ -85,14 +123,14 @@ python -m chronos_research eval --providers groq --limit 20
 ```
 
 It reports accuracy (of answers given), recall, recall on cases with a referenced source, traps caught,
-requests and cost per provider/model, appends to `evals/history.jsonl` (shown on Settings) and writes
-per-case details to `evals/runs/`. Run it whenever a model, prompt or provider changes.
+requests and cost per provider/model, appends to `data/evals/history.jsonl` (shown on Settings) and writes
+per-case details to `data/evals/runs/`. Run it whenever a model, prompt or provider changes.
 
 ## Learning from rejections
 
-Rejection reasons become short rules in `knowledge/lessons.yaml`, fed to the Planner, Researchers and
+Rejection reasons become short rules in `data/lessons.yaml` (seeded from `knowledge/lessons.yaml`), fed to the Planner, Researchers and
 Verifier. Settings shows approval rates per agent, model and source domain, and suggests demoting
-low-rate domains; a demotion only happens when you confirm it.
+low-rate domains; a demotion only happens when you confirm it, and is kept in `data/demoted_domains.yaml`.
 
 ## Costs
 
@@ -101,24 +139,12 @@ skipped while the budget is 0). When a provider hits its daily limit mid-run the
 `LLM_MAX_RPM` throttles requests. `VERIFIER_PROVIDER` can put your strongest model first for the Verifier
 and Resolver. `AGENT_RUN_BUDGET_USD` (default 0) caps paid spend per run. Every fetch and search is cached.
 
-## Phase 2: deploy
+## Later: moving off this computer
 
-**Recommendation: Fly.io** (one small machine + a 3 GB volume for runs, change sets and snapshots;
-it stops when idle), behind **Cloudflare Access** with an email allowlist.
-
-1. `fly launch --copy-config --config deploy/fly.toml --no-deploy`, then `fly volumes create lab_data --size 3`.
-2. `fly secrets set` your LLM keys, `SERPER_API_KEY`, `GITHUB_TOKEN`, `CF_ACCESS_TEAM_DOMAIN`, `CF_ACCESS_AUD`, `LAB_IMPORT_TOKEN`.
-3. In Cloudflare: proxy your hostname to the Fly app, create an Access application with an email
-   allowlist policy, and copy its AUD tag. The app verifies the `Cf-Access-Jwt-Assertion` on every
-   request (except `/healthz`), so it is safe even if someone finds the Fly URL.
-4. Set `RESEARCH_LAB_PUBLIC_URL` to that hostname and `fly deploy --config deploy/fly.toml`.
-
-**Nightly**: `.github/workflows/nightly.yml` picks the top gap cell, runs it to a pending change set, keeps
-it as a workflow artifact and, when `RESEARCH_LAB_PUBLIC_URL` is set (repo variable), sends it with its
-snapshots to the lab's `/api/import` (secret `LAB_IMPORT_TOKEN`, plus a Cloudflare Access service token
-in `CF_ACCESS_CLIENT_ID`/`CF_ACCESS_CLIENT_SECRET`). Imported change sets land in **Pending** only;
-snapshots are checked against their hashes so quotes are re-verified on the lab. The job has no token
-for Chronos Atlas, so it can never open a PR.
+Not built yet, by decision (stage 1 is local only). Because all state is in `CREW_DATA_DIR` and no path
+is hard-coded, a GitHub Actions worker or a hosted dashboard later mainly needs somewhere to keep that
+folder between runs. The dashboard already checks a Cloudflare Access token when `CF_ACCESS_TEAM_DOMAIN`
+and `CF_ACCESS_AUD` are set; leave them empty locally.
 
 ## GitHub token
 
@@ -131,4 +157,4 @@ uses it (`github_pr.py`) refuses deletes, merges, auto-merge, force updates, any
 
 `pytest -q` runs offline with no keys: unit tests for every deterministic check, a dry run of the whole
 Flow with fixture pages and scripted agents, the no-push/no-merge guard, provider fallback, AUTO_PR
-paths, the nightly hand-over, and the eval scorer against the trap pages.
+paths, the data-folder layout, the doctor and token check, and the eval scorer against the trap pages.

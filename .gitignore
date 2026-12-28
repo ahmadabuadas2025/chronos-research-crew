@@ -4,15 +4,5 @@ __pycache__/
 *.pyc
 .pytest_cache/
 *.egg-info/
-runs/*
-!runs/.gitkeep
-changesets/pending/*
-changesets/approved/*
-changesets/rejected/*
-!changesets/**/.gitkeep
-changesets/approvals.jsonl
-snapshots/*
-!snapshots/.gitkeep
-cache/
-knowledge/stats.json
-evals/runs/
+# All crew state (briefs, runs, change sets, snapshots, cache, lessons, eval history): CREW_DATA_DIR
+/data/
